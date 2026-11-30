@@ -1,6 +1,6 @@
 {
- "week": "2026-W48",
- "opgehaald": "2026-11-23T05:10:14.527147+00:00",
+ "week": "2026-W49",
+ "opgehaald": "2026-11-30T05:10:55.811799+00:00",
  "status": {
   "Link Magazine": {
    "uitkomst": "gevonden",
@@ -18,7 +18,7 @@
    "uitkomst": "gevonden",
    "status": 200,
    "items": 50,
-   "vers": 5
+   "vers": 7
   },
   "Vraag en Aanbod": {
    "uitkomst": "gevonden",
@@ -30,19 +30,19 @@
    "uitkomst": "gevonden",
    "status": 200,
    "items": 10,
-   "vers": 1
+   "vers": 5
   },
   "Installatie.nl": {
    "uitkomst": "gevonden",
    "status": 200,
    "items": 686,
-   "vers": 17
+   "vers": 15
   },
   "Bouwwereld": {
    "uitkomst": "gevonden",
    "status": 200,
    "items": 611,
-   "vers": 11
+   "vers": 6
   },
   "Technisch Weekblad": {
    "uitkomst": "niet gemeten",
@@ -60,13 +60,13 @@
    "uitkomst": "gevonden",
    "status": 200,
    "items": 30,
-   "vers": 6
+   "vers": 4
   },
   "Trends in HR": {
    "uitkomst": "gevonden",
    "status": 200,
    "items": 9,
-   "vers": 3
+   "vers": 6
   },
   "MT/Sprout": {
    "uitkomst": "niet gemeten",
@@ -78,185 +78,221 @@
    "uitkomst": "gevonden",
    "status": 200,
    "items": 10,
-   "vers": 6
+   "vers": 5
   },
   "Google News #1 (regio)": {
    "uitkomst": "gevonden",
    "status": 200,
-   "items": 6,
-   "vers": 6
+   "items": 12,
+   "vers": 12
   },
   "Google News #2 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 8,
-   "vers": 8
-  },
-  "Google News #3 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 22,
-   "vers": 22
-  },
-  "Google News #4 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 1,
-   "vers": 1
-  },
-  "Google News #5 (regio)": {
    "uitkomst": "gevonden",
    "status": 200,
    "items": 7,
    "vers": 7
   },
-  "Google News #6 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 10,
-   "vers": 10
-  },
-  "Google News #7 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 10,
-   "vers": 10
-  },
-  "Google News #8 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 6,
-   "vers": 6
-  },
-  "Google News #9 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 4,
-   "vers": 4
-  },
-  "Google News #10 (regio)": {
-   "uitkomst": "leeg",
-   "status": 200,
-   "items": 33,
-   "vers": 0
-  },
-  "Google News #11 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 1,
-   "vers": 1
-  },
-  "Google News #12 (regio)": {
-   "uitkomst": "gevonden",
-   "status": 200,
-   "items": 23,
-   "vers": 23
-  },
-  "Google News #13 (arbeidsmarkt)": {
+  "Google News #3 (regio)": {
    "uitkomst": "gevonden",
    "status": 200,
    "items": 9,
    "vers": 9
   },
-  "Google News #14 (arbeidsmarkt)": {
-   "uitkomst": "leeg",
+  "Google News #4 (regio)": {
+   "uitkomst": "gevonden",
    "status": 200,
-   "items": 0,
-   "vers": 0
+   "items": 9,
+   "vers": 9
+  },
+  "Google News #5 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 5,
+   "vers": 5
+  },
+  "Google News #6 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 5,
+   "vers": 5
+  },
+  "Google News #7 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 9,
+   "vers": 9
+  },
+  "Google News #8 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 1,
+   "vers": 1
+  },
+  "Google News #9 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 6,
+   "vers": 6
+  },
+  "Google News #10 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 78,
+   "vers": 2
+  },
+  "Google News #11 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 6,
+   "vers": 6
+  },
+  "Google News #12 (regio)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 7,
+   "vers": 7
+  },
+  "Google News #13 (arbeidsmarkt)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 8,
+   "vers": 8
+  },
+  "Google News #14 (arbeidsmarkt)": {
+   "uitkomst": "gevonden",
+   "status": 200,
+   "items": 1,
+   "vers": 1
   },
   "Google News #15 (arbeidsmarkt)": {
    "uitkomst": "gevonden",
    "status": 200,
-   "items": 24,
-   "vers": 24
+   "items": 21,
+   "vers": 21
   }
  },
  "artikelen": [
   {
-   "titel": "Werkgevers: cao-eisen bouwbonden leiden tot ruim 20 procent hogere loonkosten",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkdFbmhTamtzTnc2STcxclhwZWlQejRueUpScGlqTl81YjNxclJ5M2s0d2RwZkt0b2VIV2x2Sk1mTGo2S3AtRXJRZU4wOExodXk0cFpXQVdCcVllbTg1OXRhSU1PanhURDhQcDNsRHotRFppYVJGcFJDaVZiQTVENU0ydkx6YzBiQ2tSczA3RVNXS3BSeVhQSllST2hQT09TRVNOOC0tMkFsREFHRHJ5d3l0Rm1BRDMzM1FjbnJXVElyNGt0dS1hZ0FlcnRYal91R3c?oc=5",
-   "datum": "2026-11-19T13:30:44+00:00",
-   "bron_artikel": "Aannemervak.nl",
-   "score": 9,
+   "titel": "Shell Moerdijk doet geen enkele handreiking aan 850 werknemers, vakbonden teleurgesteld",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlJDdUhndFo3NEZGZllZUjhYT29wWVZlYWtUUU9RTmJhbXhqS1llRldCcDNNNWhUYk1xRklLX01tV2NKdlZxcDVoaEJpMGhXUnV5NDBJcmZNRkt6R2d6S3lsMW1RcVFka0tCR2pjcTAwX2RFSHAxLWdhQUE3NldrWXZCc1NTUXVPOTMwZ1NVWU0xc011dEJsUmI4akF3Nl9pTGs2eDdZME1NTzg3MF9wZEpLdGZDemM5am5ldXRNeWZMcE0xdnVuLTgxeVk?oc=5",
+   "datum": "2026-11-26T05:02:00+00:00",
+   "bron_artikel": "Brabants Dagblad",
+   "score": 8,
    "waarom": [
     "arbeidsmarkt",
     "regio",
-    "industrie",
     "gerichte zoekvraag"
    ],
-   "bron": "Aannemervak.nl",
-   "via": "Google News #13 (arbeidsmarkt)",
-   "sectie": "arbeidsmarkt",
-   "samenvatting": "Werkgevers: cao-eisen bouwbonden leiden tot ruim 20 procent hogere loonkosten Aannemervak.nl"
-  },
-  {
-   "titel": "Nieuwe fase voor waterstofnetwerk Noord-Nederland: 'Nieuwbouw nodig tussen Emmen en Elim'",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSlBhY0otLWpjS18wZUVVX2RFek1HSTNNMHhJRjR5NURKVE9EbjRjbVFvUHIwaXlJQkdIb2d5bTBLQUlPcFItb1lKNDRvQndjTjZDaXJ6RGQ4b3dvZ3AwQ1NMNEhwaVNDRE1EU1VlV2NTdl8yaEcyejV5d0dQbllLM0pad0NVVXFaVjdPX3hGRnR3NkF5SU5fNnN0dWphcnFVdTNMMFV6V0tLMG00UHcyVFdWa3VTUzVmb1BzTjhWb2I4WFZtMTRF?oc=5",
-   "datum": "2026-11-22T15:12:55+00:00",
-   "bron_artikel": "RTV Drenthe",
-   "score": 7,
-   "waarom": [
-    "regio",
-    "bedrijfssignaal",
-    "gerichte zoekvraag"
-   ],
-   "bron": "RTV Drenthe",
-   "via": "Google News #9 (regio)",
+   "bron": "Brabants Dagblad",
+   "via": "Google News #4 (regio)",
    "sectie": "regio",
-   "samenvatting": "Nieuwe fase voor waterstofnetwerk Noord-Nederland: 'Nieuwbouw nodig tussen Emmen en Elim' RTV Drenthe"
+   "samenvatting": "Shell Moerdijk doet geen enkele handreiking aan 850 werknemers, vakbonden teleurgesteld Brabants Dagblad"
   },
   {
-   "titel": "Nijmegen investeert niet in aanpak grondwater, bewoners zijn boos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb3hvbHZmT3d5SExoSnlSOThHSjRWWEZjeU9TdjhvSG5DM0ZJMHBxaEdtYmUzS0tzLTdMWXFsLWd4Z1hpV2FwS3pJV1pLMHFyRDJpRVdRZ29OenZhcVI4MG1vdWRRR3hob3g3d00wOXYyY2RMZFEwX0ZoTGVQZzVSZldDbWc5dFFYSWEyb1dhS1FSQm1zbVRKWEdEQjhnUWpKc19iblhpekJvalZqQkQwb3Q0RG1OQVpvZEhwT2lqS245dw?oc=5",
-   "datum": "2026-11-21T00:24:30+00:00",
-   "bron_artikel": "Drimble",
-   "score": 7,
-   "waarom": [
-    "regio",
-    "bedrijfssignaal",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Drimble",
-   "via": "Google News #1 (regio)",
-   "sectie": "regio",
-   "samenvatting": "Nijmegen investeert niet in aanpak grondwater, bewoners zijn boos Drimble"
-  },
-  {
-   "titel": "EventPay opent Nederlandse vestiging in Utrecht",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04NlVkVWJUaW5xTzVEaHVQV0tZTlprbkZneDlzZUlJOGNwR21UUjdCNDhGR0VJeUtvMmhCbTBJYWFfOWRtblNCUlNhZkl4cmpZYWluejdVWFlSNGdMTHRuTUY4SDdGdXNQQkFDazZwelRKNk9DSFhCZkhjSQ?oc=5",
-   "datum": "2026-11-20T11:25:00+00:00",
-   "bron_artikel": "EB LIVE",
-   "score": 7,
-   "waarom": [
-    "regio",
-    "bedrijfssignaal",
-    "gerichte zoekvraag"
-   ],
-   "bron": "EB LIVE",
-   "via": "Google News #7 (regio)",
-   "sectie": "regio",
-   "samenvatting": "EventPay opent Nederlandse vestiging in Utrecht EB LIVE"
-  },
-  {
-   "titel": "Nieuwbouw in Rijssen zonder stroom door vol stroomnet",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1pSeWZvV0RqZURfVWZOTUpvYXlxdmpiNGlpcHMxd3hmb3hjWUplazhjMVRDTG5tQlN3QXcxTU1Ud2I5TmRPTGVNWjkxSVdCT21WOHJ5ZFRfOVdwQ0dfb0lqd2hmc2hPX0J2RlpUaGJVZGZWY1JRekt4bzdfa1piVU1PMHhrX0xLYlFOSFpLbTVZNkV0Uk45WnoxUVI?oc=5",
-   "datum": "2026-11-19T14:30:00+00:00",
+   "titel": "Correia ontslagen, maar lezers wijzen ook naar andere hoofdrolspeler bij FC Utrecht",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUR1dzJMajdjcl93NUdXS3hsOXVSdXdhcS1RYng0ZjdQVXFMTXprd3JRZ2EzOXZLSnlqRXh2VlAtXzRiOExuRkdqQXVFQ2tRVmZZMmloRkd3RFR3MEs0OXpaaDVaVkt1S2FWSFdNMmRUSkxKMVZmYmw2NmdrNEhuZGJvUmRHa2xsSzdUVkZBSUU1czJZbERaaUVmNWJ6cjJibHE2T1pDZ2xTQVBCYkp1WlNMcVF3QWtybWc?oc=5",
+   "datum": "2026-11-25T11:02:31+00:00",
    "bron_artikel": "AD.nl",
-   "score": 7,
+   "score": 8,
    "waarom": [
+    "arbeidsmarkt",
     "regio",
-    "bedrijfssignaal",
     "gerichte zoekvraag"
    ],
    "bron": "AD.nl",
-   "via": "Google News #2 (regio)",
+   "via": "Google News #11 (regio)",
    "sectie": "regio",
-   "samenvatting": "Nieuwbouw in Rijssen zonder stroom door vol stroomnet AD.nl"
+   "samenvatting": "Correia ontslagen, maar lezers wijzen ook naar andere hoofdrolspeler bij FC Utrecht AD.nl"
+  },
+  {
+   "titel": "Twentse folieproducent opnieuw in de problemen: ‘Er lopen al opkopers door de fabriek, we gaan failliet’",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU05EOEYyWU9sUlBMdnNiMVpDakJTVkRKN2w3VGVINGQ0NE9ONWpEeVQ2c2ZoWjdjSEtfT1BwMnh6Yy1sV21uYksyRk9kdVI0MnQtX3JIbThIVUZvVnNVZks0VUc5QW5XejRaRTZxZk84bzhfVFotTWlMWFlLRGh1d3BhX0Ficm5GZDJVakpjdkUzOGk0Y1p4c1paNFVIX0tYTFpZNnZNM3Vyd0xlR25TbS1NUnlOUmZUaS1JZmNWVVdfeGotaHBiLW5mNHVDMGF0cFQyT1A4Y0JWM3hTVEVHcA?oc=5",
+   "datum": "2026-11-25T08:09:47+00:00",
+   "bron_artikel": "De Gelderlander",
+   "score": 8,
+   "waarom": [
+    "regio",
+    "bedrijfssignaal",
+    "industrie",
+    "gerichte zoekvraag"
+   ],
+   "bron": "De Gelderlander",
+   "via": "Google News #4 (regio)",
+   "sectie": "regio",
+   "ook_bij": [
+    "de Stentor",
+    "Tubantia"
+   ],
+   "samenvatting": "Twentse folieproducent opnieuw in de problemen: ‘Er lopen al opkopers door de fabriek, we gaan failliet’ De Gelderlander"
+  },
+  {
+   "titel": "BABO Group opent tweede vestiging in Doetinchem",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWFsREEzSTM4QWtXaUNWYTNrbGk2SlRvRnJ4U25vTTBrX3hfMEhyMERrQVJES0JLOTRITEdWUDUtU0U5RFd6VGN2VEY3MVk5bHVJZ2twdWF0dGtNRTlOeTZmXzhnMnQ0dUhqVS15ODhVdXJsREEtWlllOEZYYlc5TWFabkgwR3VsRHJaTGY5dUgxeHNHRkJvYjc5VFItYWRZYWdQUnhVRmpFdzVOVFEzQmN2SEFIcXBuSlJZ?oc=5",
+   "datum": "2026-11-27T16:01:26+00:00",
+   "bron_artikel": "ANP Persportaal",
+   "score": 7,
+   "waarom": [
+    "regio",
+    "bedrijfssignaal",
+    "gerichte zoekvraag"
+   ],
+   "bron": "ANP Persportaal",
+   "via": "Google News #1 (regio)",
+   "sectie": "regio",
+   "samenvatting": "BABO Group opent tweede vestiging in Doetinchem ANP Persportaal"
+  },
+  {
+   "titel": "BYD opent vestiging in Nijmegen en pop-up in Sittard",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRjZqaW9fMFlSakg3Q2ROMWNpQ3QwVHFuX21vV0drS1pJWG11U1p3d21CaWY4dW5sWmhQMndOTEtlMkZrNTlqZy1mazRvLTl1aEI1MWZrU1RwSHZmcXdJRVJoQ09LbDFXYWVDdDhjRHVGdXNXRjYyNDhkYWdsX2d0eURSVUZscVVWUi0xbkpBQ3o?oc=5",
+   "datum": "2026-11-26T15:59:33+00:00",
+   "bron_artikel": "GadgetGear.nl",
+   "score": 7,
+   "waarom": [
+    "regio",
+    "bedrijfssignaal",
+    "gerichte zoekvraag"
+   ],
+   "bron": "GadgetGear.nl",
+   "via": "Google News #1 (regio)",
+   "sectie": "regio",
+   "samenvatting": "BYD opent vestiging in Nijmegen en pop-up in Sittard GadgetGear.nl"
+  },
+  {
+   "titel": "Waterschap investeert in waterveiligheid en rioolwaterzuivering Amersfoort: waterschapsbelasting stijgt in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNUNLaGdXSnNiVHFGb1NpOGlBa3BiWng4ME56eVVjRXJQNVVLOU9VYVNQV056TUVpTGpTekRIdzF2MDZZX091ZGNtN0M1Z3c5bDRFVWJVSVZKd0ZMQ1ppSThsTFVTMmJ0VEtYQVBDdnpOd1dDUGhQcDg2Vk81TXZ2UmNocEgtV2dnS3JOcENSX3l1bzUyVXNGMVg2WEphMlNHVTFBNklxbkF0SlFuWnJSdnJnZlhXTkRrUU1uUVVrN0FWc0E?oc=5",
+   "datum": "2026-11-25T09:22:00+00:00",
+   "bron_artikel": "destadamersfoort.nl",
+   "score": 7,
+   "waarom": [
+    "regio",
+    "bedrijfssignaal",
+    "gerichte zoekvraag"
+   ],
+   "bron": "destadamersfoort.nl",
+   "via": "Google News #7 (regio)",
+   "sectie": "regio",
+   "samenvatting": "Waterschap investeert in waterveiligheid en rioolwaterzuivering Amersfoort: waterschapsbelasting stijgt in 2027 destadamersfoort.nl"
+  },
+  {
+   "titel": "Barista Cafe Veenendaal weer open na flinke uitbreiding en make-over",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOW1CNHZFeHZZS3RVWVRqVEMtZHpEZlM0WWxsQlFFTVplanItT0d2dFJKWXNGeERxWnJxY1JhMEMwSC1yeTRxOEhqNG01QnJQWHFhSXVtSF80S0oxRlZzUVFURnZBd3JuWGNkMkNLOTdJMm5RdXVJWVFyNEhFY2QxN0xtTWlZQ3p1cWJyRS1PVVZYb3JyU1ZKaQ?oc=5",
+   "datum": "2026-11-25T09:00:00+00:00",
+   "bron_artikel": "Lunchroom.nl",
+   "score": 7,
+   "waarom": [
+    "regio",
+    "bedrijfssignaal",
+    "gerichte zoekvraag"
+   ],
+   "bron": "Lunchroom.nl",
+   "via": "Google News #7 (regio)",
+   "sectie": "regio",
+   "samenvatting": "Barista Cafe Veenendaal weer open na flinke uitbreiding en make-over Lunchroom.nl"
   },
   {
    "titel": "Zevenaar krijgt aansluitstop op stroomnet, problemen voor nieuwbouw",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2E4bV9TVzZiOGpBblp2Z3hRZHAxTFU4bE9ZalNLSlZSQjhVNGdWOU5lR1JHWVRuLXAzS3BPbkY3YTRlYnhMMTZkSHFTMDdqSGl4YWtkMW5wbUJWRzZOLUdraVUzY1dlQjdXcUFKQzZQTmphSXFrN3JSUmplZURRWXZBZnU0c3pRSzR5cXNyY1cwWjFfMHE3SzRCbG4yVnhCclE?oc=5",
-   "datum": "2026-11-19T06:50:28+00:00",
+   "datum": "2026-11-25T08:00:00+00:00",
    "bron_artikel": "Zevenaar.nieuws.nl",
    "score": 7,
    "waarom": [
@@ -270,73 +306,57 @@
    "samenvatting": "Zevenaar krijgt aansluitstop op stroomnet, problemen voor nieuwbouw Zevenaar.nieuws.nl"
   },
   {
-   "titel": "Niet de markt, maar bedrijven en rijke supporters: zo wil PSV de helft van 400 miljoen voor uitbreiding stadion ophalen",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaXBRUEpwam5MeXVmV3RIU0FxbTJrMFctRTJQT2tmckRieGhmY3dRZ3FvT3FLeUF2ai10M3NBWlFtTGZfWXZHekF2UUFYTlBDQXRUQUZ3dXNhOG9iUjBsVmVOVEJXLTZaNXBfVVhJd09vd2dfaExEMnlLUExlUFF6bE5xcDVIRU8wUnRtOV9icERpNklMSzZGaEtadHpJN185MlpMOG5mTHF4S2hMX2FNX3EtRk9Xd3VraWYyekNxbFdMX2ktSkk4Q2VYZ3JNNjFtOGxxS1YtNWp6ZW14eTFlRG5qU0tiLXpqa2Fn?oc=5",
-   "datum": "2026-11-19T06:30:00+00:00",
-   "bron_artikel": "Brabants Dagblad",
+   "titel": "Valpartij door gladheid leidt tot sluiting buurtcentrum De Weide Wereld",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkdGNWVSU1dLelZIOWU2SjNCSjhVd2RKQjYwR0IwTGxKOENselA2eWhUSmJYWU9OYmFRQS00c2J2RzNlU0YyWDBoaUlHb0dRdkVyVlVPNkZreXFMQ1NqWEFKamVIX3NOUy1EVjR5YkdxVXg0SnVNckhfekJhUFRrZVVYME5ZMWQ3bkw0eW5vSTNsS3hnVGJGaGY2VWRwQ2txWVhUMEJNeHE1dGRzV2dnVGJn?oc=5",
+   "datum": "2026-11-25T07:38:00+00:00",
+   "bron_artikel": "RTV Utrecht",
    "score": 7,
    "waarom": [
     "regio",
     "bedrijfssignaal",
     "gerichte zoekvraag"
    ],
-   "bron": "Brabants Dagblad",
-   "via": "Google News #3 (regio)",
+   "bron": "RTV Utrecht",
+   "via": "Google News #11 (regio)",
    "sectie": "regio",
-   "samenvatting": "Niet de markt, maar bedrijven en rijke supporters: zo wil PSV de helft van 400 miljoen voor uitbreiding stadion ophalen Brabants Dagblad"
+   "samenvatting": "Valpartij door gladheid leidt tot sluiting buurtcentrum De Weide Wereld RTV Utrecht"
   },
   {
-   "titel": "Geen `schaampas`, maar een pas om trots op te zijn: Veenendaal kijkt naar uitbreiding van minimapas",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeWtjVEc0dHMyQlVQRnRDaWZ0dldMLUtvQVpTemhFclpHSmxFZXlfNUFpODFPRnBheXdMUFdDZG11dFRlRWhBYWt5ZkxrNGtra2pRQlE4cUhaY1lVWF9NV2xCalUyWXVjWjRmNE9sdmYwVjBoWFlFSkNMTFVNZlBuaE9scW5ibzZ4ZlRkYlA3NDVWRjdaS2E2YXFfMzF4SFFsdlVIQUJyZlpUamx1TEE5MndmMURyOWw0Vl9aZjFhQ29RYUQ5T05XVWxVWTBLY3hIZ3pUMjdQUC1qNUhhelBZek9jNGNraTkxQUJsdw?oc=5",
-   "datum": "2026-11-18T10:49:16+00:00",
-   "bron_artikel": "Drimble",
+   "titel": "Pilkington Nederland sluit isolatieglasproductie Enschede",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHlxQ1R3UHF0OUZoeXlmeG9yUXhKVU53bVVZcVdSamlFLVA3cEpNM0R1RS1PVGozSlB4VmYyRi1VR0d3SjVqUHNEVnBUUkRHWC1NY1BFNTdVRkw5bWNPN3NVLWJ1RXEzTkQ4eFRKcDVsa0wzVUFJMjJnbnlhaEI5Y1NqRFhBcE5YTGcxUzlHY09WRDRaR2c?oc=5",
+   "datum": "2026-11-24T15:51:56+00:00",
+   "bron_artikel": "Glas in Beeld",
    "score": 7,
    "waarom": [
     "regio",
     "bedrijfssignaal",
     "gerichte zoekvraag"
    ],
-   "bron": "Drimble",
-   "via": "Google News #7 (regio)",
+   "bron": "Glas in Beeld",
+   "via": "Google News #2 (regio)",
    "sectie": "regio",
-   "samenvatting": "Geen `schaampas`, maar een pas om trots op te zijn: Veenendaal kijkt naar uitbreiding van minimapas Drimble"
+   "samenvatting": "Pilkington Nederland sluit isolatieglasproductie Enschede Glas in Beeld"
   },
   {
-   "titel": "Nieuwe bewoner op komst in Blijdorp: gorillavrouwtje Indigo verhuist naar Rotterdam",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0RUUERvU3ktTFFQd2RNc0JkOTZya2QzQzJHMmx2UUNiMjJFOXA1Mkl2MVhMMHV5RXcxTWUwcF8xcW5JaUZXeFVWWmxNTE4wU2hUYTVLRmZOZmZNU2RhYi1Eb2gtdVZqakFZczUzNTlmdGRsNTd0bmJlZU9pbkZfY2hrQlk2ZnBaeHlCZHdZemE2LWpUdlBLZEcyV0NtQnlXUFpDZzdFRy1VMDE3bTFOeg?oc=5",
-   "datum": "2026-11-18T09:03:08+00:00",
-   "bron_artikel": "dehavenloods.nl",
+   "titel": "Nieuwe fase voor waterstofnetwerk Noord-Nederland: 'Nieuwbouw nodig tussen Emmen en Elim'",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSlBhY0otLWpjS18wZUVVX2RFek1HSTNNMHhJRjR5NURKVE9EbjRjbVFvUHIwaXlJQkdIb2d5bTBLQUlPcFItb1lKNDRvQndjTjZDaXJ6RGQ4b3dvZ3AwQ1NMNEhwaVNDRE1EU1VlV2NTdl8yaEcyejV5d0dQbllLM0pad0NVVXFaVjdPX3hGRnR3NkF5SU5fNnN0dWphcnFVdTNMMFV6V0tLMG00UHcyVFdWa3VTUzVmb1BzTjhWb2I4WFZtMTRF?oc=5",
+   "datum": "2026-11-22T15:10:00+00:00",
+   "bron_artikel": "RTV Drenthe",
    "score": 7,
    "waarom": [
     "regio",
     "bedrijfssignaal",
     "gerichte zoekvraag"
    ],
-   "bron": "dehavenloods.nl",
-   "via": "Google News #12 (regio)",
+   "bron": "RTV Drenthe",
+   "via": "Google News #9 (regio)",
    "sectie": "regio",
-   "samenvatting": "Nieuwe bewoner op komst in Blijdorp: gorillavrouwtje Indigo verhuist naar Rotterdam dehavenloods.nl"
+   "samenvatting": "Nieuwe fase voor waterstofnetwerk Noord-Nederland: 'Nieuwbouw nodig tussen Emmen en Elim' RTV Drenthe"
   },
   {
-   "titel": "Schaatsbaan Rotterdam opent 14e seizoen met feestelijke Grand Opening: schaatsen vanaf €1",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUxRN09fX0I3eU5QM1lvcGJEcGIza1V4aUVVOExBbkdaV2NsZUg1MUNoZHBrY2VMUmxmOXAtM3JzSGtpSm5fUVBnMUZMWVZQdk43QlVtaDRYZmpLVHJTdG1kR3lydWpydmlOZktiUW95UW5FckJFZ0g0SmQ2OUhLWndqUjB3YkJCalNCRjFUWjJPdU5EM0dNLTVUR2YyaGowOXdmcy1VSXZyd3hWMllCMw?oc=5",
-   "datum": "2026-11-17T12:45:00+00:00",
-   "bron_artikel": "dehavenloods.nl",
-   "score": 7,
-   "waarom": [
-    "regio",
-    "bedrijfssignaal",
-    "gerichte zoekvraag"
-   ],
-   "bron": "dehavenloods.nl",
-   "via": "Google News #12 (regio)",
-   "sectie": "regio",
-   "samenvatting": "Schaatsbaan Rotterdam opent 14e seizoen met feestelijke Grand Opening: schaatsen vanaf €1 dehavenloods.nl"
-  },
-  {
-   "titel": "Groeien zonder je team op te schalen",
-   "link": "https://www.metaalnieuws.nl/groeien-zonder-je-team-op-te-schalen/",
-   "datum": "2026-11-17T10:30:10+00:00",
+   "titel": "Routekaart Circulaire en Weerbare Machinebouw gepubliceerd",
+   "link": "https://www.metaalnieuws.nl/routekaart-circulaire-en-weerbare-machinebouw-gepubliceerd/",
+   "datum": "2026-11-25T14:07:51+00:00",
    "bron_artikel": "",
    "score": 6,
    "waarom": [
@@ -347,43 +367,133 @@
    "bron": "Metaalnieuws",
    "via": "Metaalnieuws",
    "sectie": "branche",
-   "samenvatting": "Wie wil groeien, merkt dat al snel aan de voorkant: elke aanvraag vraagt om iemand die controleert en calculeert. Tegelijk krimpt het aantal calculators en werkvoorbereiders, en is te weinig nieuwe aanwas. Volgens de Metaalunie is personeelstekort de meest genoemde belemmering in de MKB-maakindustri"
+   "samenvatting": "Nederland is een land van machinebouwers. Met zo’n 3.700 bedrijven, ruim 100.000 banen en € 21 miljard bruto toegevoegde waarde is de machinebouw één van de motoren van onze economie. Tegelijk staat de sector onder druk: kosten stijgen, de concurrentie uit Azië groeit en de toegang tot grondstoffen,"
   },
   {
-   "titel": "Steeds meer hoogopgeleiden, maar werkgevers zoeken vakmensen",
-   "link": "https://www.personeelsnet.nl/bericht/steeds-meer-hoogopgeleiden-maar-werkgevers-zoeken-vakmensen",
-   "datum": "2026-11-16T12:56:00+02:00",
-   "bron_artikel": "",
+   "titel": "Nog geen overeenstemming over nieuwe cao Metalektro",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQl9hUzN6OGRYUm9lbUJRUlgxcko5UTZObDhlRHlhLWc2OW9ac1JUcGdLaE9zVHNjaGxlUl81RlhnN1VNOWRDbGg1T2ZYd3Q0bVpCWkpQRjZkZGdMR2hhRUd1QnowUEpiY2Q0WHpfSkNPSDdoVGN6VmFJWl9QSzVRWlowX3h1VmpIZ3FkRm11eXFiUGxDTEVQbF93UlZoSXVEZHk4cGxCSFkwcmdVdHVB?oc=5",
+   "datum": "2026-11-24T10:10:14+00:00",
+   "bron_artikel": "Metaal Magazine",
    "score": 6,
    "waarom": [
     "arbeidsmarkt",
-    "bedrijfssignaal",
-    "industrie"
+    "industrie",
+    "gerichte zoekvraag"
    ],
-   "bron": "Personeelsnet",
-   "via": "Personeelsnet",
-   "sectie": "branche",
-   "samenvatting": "Nederland krijgt steeds meer hoogopgeleiden. Dat lijkt een gunstige ontwikkeling voor onze kenniseconomie, maar op de arbeidsmarkt ontstaat een steeds grotere tegenstelling. Terwijl het aantal hbo- en wo-opgeleiden groeit, worden praktisch geschoolde vakmensen juist schaarser. Volgens Intelligence G"
+   "bron": "Metaal Magazine",
+   "via": "Google News #13 (arbeidsmarkt)",
+   "sectie": "arbeidsmarkt",
+   "ook_bij": [
+    "FNV",
+    "Metaal Magazine"
+   ],
+   "samenvatting": "Nog geen overeenstemming over nieuwe cao Metalektro Metaal Magazine"
   },
   {
-   "titel": "AAR: Wat wil jij voor de nieuwe B-cao?",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjhaVDUyRGhHMmxoWEYtR3RRQUkyc2JmY3MzT3paUElncExOLWRJcUJPbk05R2dQVW5STDU0RUhqR3JvRE5SVVNLVkxJTmJjZTB3QzJ6TjZLRE0xaUltVkVtNnp6R1pIU2lJZzdMdnhoSmNrZDh1UEhRdUI2d2lBWFRR?oc=5",
-   "datum": "2026-11-20T13:43:40+00:00",
-   "bron_artikel": "De Unie",
+   "titel": "FNV Metaal: loonbod voor nieuwe cao Metalektro ‘simpelweg onvoldoende’",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2xUSDdDRDRLSW1iZGJlZGlJWklFUVRZZ0ROQUZ3bXBjUkRGdHh6NUx6SG5aeXNSRXBkbThMa09aSWI5Rmtjd3BNZU93M216S1AwSm85S2R6QVc0aVkwQVRuLUNNanEya1dxOUVZTFdUR2k2TXRJYXBaTjlka1YtS2dCNG1fenhKRmM0U1pDa2RPSVFLaWJ1alIwN0c?oc=5",
+   "datum": "2026-11-23T20:38:51+00:00",
+   "bron_artikel": "MetaalNieuws",
+   "score": 6,
+   "waarom": [
+    "arbeidsmarkt",
+    "industrie",
+    "gerichte zoekvraag"
+   ],
+   "bron": "MetaalNieuws",
+   "via": "Google News #13 (arbeidsmarkt)",
+   "sectie": "arbeidsmarkt",
+   "ook_bij": [
+    "Metaalnieuws"
+   ],
+   "samenvatting": "FNV Metaal: loonbod voor nieuwe cao Metalektro ‘simpelweg onvoldoende’ MetaalNieuws"
+  },
+  {
+   "titel": "Aannemer Bos & Zn. uit Bilthoven failliet, curator onderzoekt doorstart",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUNneWJrZ0pteVZJV19oRWJOVTd5dUhaMWFUMW1Jd0NVamFzSHI1QnN3a3o0WmlNNXBKeUY5cFFqNHVvQXU3VkpqblhubnFXb180ak9uUlQzN24wcTkzX2FNd3JXUk5SWU5ncW5POHJJTk5lQU9yczl4d1ZYQkxqVko3dG10cnhIUGpWUlFiSmJBbmtwTDhUS1VQOWpjZTRueDE1NGNHNS1IbjBvZ1pNUS1fcUNiRkFw?oc=5",
+   "datum": "2026-11-29T13:20:36+00:00",
+   "bron_artikel": "Faillissementsdossier",
+   "score": 5,
+   "waarom": [
+    "bedrijfssignaal",
+    "industrie",
+    "gerichte zoekvraag"
+   ],
+   "bron": "Faillissementsdossier",
+   "via": "Google News #11 (regio)",
+   "sectie": "branche",
+   "samenvatting": "Aannemer Bos & Zn. uit Bilthoven failliet, curator onderzoekt doorstart Faillissementsdossier"
+  },
+  {
+   "titel": "FNV Spoor noemt opstelling NS-topman Koolmees onverantwoord: concreet plan tegen personeelstekort ontbreekt",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTWR2UEEzVGdrV3EzODFxQ2M3Q1FzVVp5aTJWTG1hUFdqSzJORDV0NnVSaUpkY2FGZnlTbEYyV1NEVy1ra0tVeTVJMXh6eGxjREhtbXB0TUZ0ODhwS3RCT0Q5X2YzU1VPQWJqV280TmJkdzQ4T0VKamZlU2xVNTdER1p2SU9QN1p5RDVKUFNLd1I5VEhFdnNsX2VBOERvZjFzS0tOQUpKRENITkdwdTdkVGo2U0YyM0M2M19WT21NWmgzR0M5T3lzT2FWTXRQdUJsb2VWSXJVUUlCT2dxOVVZ?oc=5",
+   "datum": "2026-11-27T09:24:14+00:00",
+   "bron_artikel": "Transport Online",
    "score": 5,
    "waarom": [
     "arbeidsmarkt",
     "gerichte zoekvraag"
    ],
-   "bron": "De Unie",
-   "via": "Google News #13 (arbeidsmarkt)",
+   "bron": "Transport Online",
+   "via": "Google News #12 (regio)",
    "sectie": "arbeidsmarkt",
-   "samenvatting": "AAR: Wat wil jij voor de nieuwe B-cao? De Unie"
+   "samenvatting": "FNV Spoor noemt opstelling NS-topman Koolmees onverantwoord: concreet plan tegen personeelstekort ontbreekt Transport Online"
   },
   {
-   "titel": "Cao-onderhandelingen Bouw en Infra van start",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWENXNFJqNmVSSHE1ZGo4Z1NpNVFReG1LUTU2TElLWTlmX19rcEdXWEJ3a2xqUWdKOTVCWVhLdFc4N0NxYVA2b0MtYWN6VS1EcmJBemNhX2NrVkM3WWdhWWRBQWhpa3dmQVhIXzZ2RjBqbHRLYUYyYkZNNDhBTHY0THpESTFFc0FaS1gzOWx4ZzZfa3lQN00tQ3gxcmV0Y19YVmp2ZlhULWFYMGR4VHc?oc=5",
-   "datum": "2026-11-19T12:53:06+00:00",
+   "titel": "Arbeidsmarktkrapte blijft afnemen, ondanks voorjaarsopleving",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR3kybU1VbkU2T1R4bWNHTGNQc0VkZnRIY0RWYUpsLVZWRFhXNmVaOW4xN1lFVno4YWRsc2NDLXRCUjRuVS1YTE1jeVA1dENlM2dVTFhfeEhUOFVQRzdVNzJpLVMwNzdFV2IwSWRSTDc2a2ZMM0pILWpUY29fQXdrWg?oc=5",
+   "datum": "2026-11-26T23:16:20+00:00",
+   "bron_artikel": "ESB",
+   "score": 5,
+   "waarom": [
+    "arbeidsmarkt",
+    "gerichte zoekvraag"
+   ],
+   "bron": "ESB",
+   "via": "Google News #14 (arbeidsmarkt)",
+   "sectie": "arbeidsmarkt",
+   "samenvatting": "Arbeidsmarktkrapte blijft afnemen, ondanks voorjaarsopleving ESB"
+  },
+  {
+   "titel": "Ook vijfde onderhandelingsronde levert nog geen akkoord cao Metalektro op",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVpNa3V3TVBYektnZW9VaklfS0txa1RILW9PSF9FUS1RdDBfckZ1STFnTEpsME4zX1ZxYXZNTERPbUtEU2o1VkQ0TktiQkRzS0V3aDFndWhjM0ZGWnpCZnZWSzJaY25PNE5JeGR1RWRfUDRqVnJaVk1sQ1F5eURncGMxbmg4dXR0ZS1QeXNxaFdPNTk0RGI0X1k3TUU2RFNEcksxNS1n?oc=5",
+   "datum": "2026-11-26T09:39:40+00:00",
+   "bron_artikel": "Vraag & Aanbod",
+   "score": 5,
+   "waarom": [
+    "arbeidsmarkt",
+    "gerichte zoekvraag"
+   ],
+   "bron": "Vraag & Aanbod",
+   "via": "Google News #13 (arbeidsmarkt)",
+   "sectie": "arbeidsmarkt",
+   "ook_bij": [
+    "Vraag en Aanbod"
+   ],
+   "samenvatting": "Ook vijfde onderhandelingsronde levert nog geen akkoord cao Metalektro op Vraag & Aanbod"
+  },
+  {
+   "titel": "Hepro Zuidbroek failliet: 50 banen weg, klanten zien aanbetalingen mogelijk verdwijnen",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORXlCMngyUV93NkJuSXRyRHc2M3dfVjZfaGQwSjk3dmg2YkhpY2R1YnhERld3X09PMW43bmI3enNCdWFzMmpRZjM2NTdtWU0wa191VXQ1Q2dvSTJTdUJUbDN4TEpRMVJSQWZCcmZOM25EZ29UeGI3YjVRQzgzMkE2TzJaZi1ZbFYzdExKdnlIT0hEWF8zUy1pWFJTRjVVaU5CbnBMQTdHeXVvU1g3bmJYdjc4eHJQSXRJYmNIdmczYUVMOVlWS2R0cXJzbTVDUUU?oc=5",
+   "datum": "2026-11-25T13:34:06+00:00",
+   "bron_artikel": "Faillissementsdossier",
+   "score": 5,
+   "waarom": [
+    "arbeidsmarkt",
+    "gerichte zoekvraag"
+   ],
+   "bron": "Faillissementsdossier",
+   "via": "Google News #4 (regio)",
+   "sectie": "arbeidsmarkt",
+   "ook_bij": [
+    "Faillissementsdossier"
+   ],
+   "samenvatting": "Hepro Zuidbroek failliet: 50 banen weg, klanten zien aanbetalingen mogelijk verdwijnen Faillissementsdossier"
+  },
+  {
+   "titel": "Eaton: Uitslag stemming vijfploegendienst afdeling Gieterij",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQWFfV09ySVhhZjVjT3p4OXdISUU3VWNaNGF3VkdCVDlRSDZkakpKYmNDdjRpbEZWM2FzeXVwY0xGQmtxN2FoTzhhZDNiQTM5TE9ld08zTjBfNGlka2Rqa1gwTWstN040VkxJdjVxVUJtOWFIazBLU19XcC03SWdPa3g5YUI0REhhai1KcmZoVnlaUmRDRDVDempzSHNqa1A5NG9rSUJONmM2OFNJWTBqbzlLVWJDM1NLSkFhS2UtQ2Vmbk44Z0tVSnRWdDU?oc=5",
+   "datum": "2026-11-24T15:26:34+00:00",
    "bron_artikel": "CNV Vakmensen",
    "score": 5,
    "waarom": [
@@ -393,208 +503,57 @@
    "bron": "CNV Vakmensen",
    "via": "Google News #13 (arbeidsmarkt)",
    "sectie": "arbeidsmarkt",
-   "ook_bij": [
-    "FNV"
-   ],
-   "samenvatting": "Cao-onderhandelingen Bouw en Infra van start CNV Vakmensen"
+   "samenvatting": "Eaton: Uitslag stemming vijfploegendienst afdeling Gieterij CNV Vakmensen"
   },
   {
-   "titel": "Aannemer zoekt net uitbreiding, drie weken later is de overname van collega-bedrijf rond",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzhsSkJuTVlzQXpoRk8teVMzZmd3MFFDUlA4Wk0zQjlUcnlhOHNxUjJ1U3U3WmgyWDdJWVlGU0tCVmNRRlZVYmU5OUNxazlVOE1TcUcwbU5Hc2o5OXNheVp2SVk4MlI2eGxYUmxObTctcGd2NXpwRHQ2ZFVvQ3kwZndUU2RqSFZHaVJBMFBON2NkZXZUNV83bDJlNkctaWxwSHV0MWU1UUdpN2t2QTJyOG03M1djXzdfV3d0WDVXNWtYejhGOWQ4SHl4d1kyQWxNdEdjLXA3NkxoaEFpNFE?oc=5",
-   "datum": "2026-11-19T10:43:38+00:00",
-   "bron_artikel": "Drimble",
-   "score": 5,
-   "waarom": [
-    "bedrijfssignaal",
-    "industrie",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Drimble",
-   "via": "Google News #2 (regio)",
-   "sectie": "branche",
-   "samenvatting": "Aannemer zoekt net uitbreiding, drie weken later is de overname van collega-bedrijf rond Drimble"
-  },
-  {
-   "titel": "‘Flexibele reiskostenregeling in nieuwe cao Bouw en Infra’",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFMydjRIQjZpMVdxU2JMOC1rbDJ5bFNmX0ppT1FKVUZvcHlWdmNnZ0x5OGZ3bWJQQ3REX3VsSXQwV3dzYnFhV090b28wdDQ5ZER3cVhpQUZsODJwbmpkanBULU5oY0xodDJFVWZfRjN2MVowZ0czMmZmRGpvNTdJWEp2ZTZNMG5vdGpGaXZNcHV0dktkZlBoU3VJTFZsX3lWVFE?oc=5",
-   "datum": "2026-11-19T10:32:26+00:00",
-   "bron_artikel": "Salaris Vanmorgen",
+   "titel": "Vijfde ronde cao-overleg Metalektro; er moet nu écht meer gebeuren",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWXpxd0xQWldjX1RVbjFUY0N3S21yN3JLcmNzUEJLSFhRdHExT2dPTWJNZkpiSjlGT21jQ0FfaDJlcjkzQU9IUUdrRGx2SzdUenF0WXpjcmZNUFFBS2ZwN0VFOTA2UXdMZk41LWdmZUZxUmxDNXV2UjV3WndIZFZiSnlJVnVNWkR3bFY4UGlBR3R3X1pIMUpkR3FyUDdXb080Wnhlc2FDOWlORlp0Q0R4TEJRRWg4SEpCU0RNSjU5NjludUY2Nm1iV0p3aFg3RFRwUVNhVEV3?oc=5",
+   "datum": "2026-11-24T11:03:43+00:00",
+   "bron_artikel": "CNV Vakmensen",
    "score": 5,
    "waarom": [
     "arbeidsmarkt",
     "gerichte zoekvraag"
    ],
-   "bron": "Salaris Vanmorgen",
+   "bron": "CNV Vakmensen",
    "via": "Google News #13 (arbeidsmarkt)",
    "sectie": "arbeidsmarkt",
-   "ook_bij": [
-    "CNV",
-    "Salaris Vanmorgen"
-   ],
-   "samenvatting": "‘Flexibele reiskostenregeling in nieuwe cao Bouw en Infra’ Salaris Vanmorgen"
+   "samenvatting": "Vijfde ronde cao-overleg Metalektro; er moet nu écht meer gebeuren CNV Vakmensen"
   },
   {
-   "titel": "Werkloosheid opnieuw onveranderd op 4 procent",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1NtdDByQmdMS1hKYnZYXzVVRkF6MkljakxMYUZtY2JKUFVlU1ljQVVOVG5tWmVORXZpdFlINi0wOFdueDVWV0ZQVmw3NzFwanpJT2hpbmdGYmZHV0VjUzh2ZUlNZHJWSll1cThoX3JUNUE2V1lBMkZHa0pfS3kyMTM1U2JsaGxoR2ItNDNRQXg?oc=5",
-   "datum": "2026-11-19T06:37:53+00:00",
-   "bron_artikel": "Accountant.nl",
+   "titel": "Onderhandelingen cao Bouw & Infra: nieuwe cao gaat niet vanzelf komen",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1lTR2lHcDFkMUpJaXFwUHRkQ3QwdWJpbzlvb2FBamRma3BOd1NOVE5pSXRKUDRXYnhPWDI4cXdtQmQwbXIyTkZ0bjFVb090RmlZa1VBanNJbWNXelEzQkdudlRabkw2VF90c0FUOEVlT2FoaE9DOHA5dmNaODUtejZ0SWtBcmVPdXlOMVVMR0hGM1ZpdkNJZllZM0VCLXdHdWkyaEplTnNZZDU1QV9Zb2VR?oc=5",
+   "datum": "2026-11-23T08:00:00+00:00",
+   "bron_artikel": "FNV",
    "score": 5,
    "waarom": [
     "arbeidsmarkt",
     "gerichte zoekvraag"
    ],
-   "bron": "Accountant.nl",
-   "via": "Google News #15 (arbeidsmarkt)",
+   "bron": "FNV",
+   "via": "Google News #13 (arbeidsmarkt)",
    "sectie": "arbeidsmarkt",
-   "ook_bij": [
-    "Welingelichte Kringen"
-   ],
-   "samenvatting": "Werkloosheid opnieuw onveranderd op 4 procent Accountant.nl"
+   "samenvatting": "Onderhandelingen cao Bouw & Infra: nieuwe cao gaat niet vanzelf komen FNV"
   },
   {
-   "titel": "Nederlandse werkloosheid stijgt naar 4 procent, arbeidsmarktkrapte neemt licht af",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObF9GcHd1Rk1zXzNoTFZhcUxQQXhWbUFPUnNQRnBnb054MHZTNG4tVkp2WkVNN3J5Q1VVQVB2V1BCbEViRlc5TnQ4WnltN2d4YlByVzd0OW8ySDhycERsLXZHVHA2OS1uTHA1OEhKcWN1WjNUV2FUYVFrdGhFajIzZ25UdDhxT1RxX3BLVW93dWMtaGFiNV9yMldUN2NKQ2NVenJwVEpWd2dQQ2ItdDlOa2RIcWhhNG8?oc=5",
-   "datum": "2026-11-18T11:29:49+00:00",
-   "bron_artikel": "Agf.nl",
-   "score": 5,
-   "waarom": [
-    "arbeidsmarkt",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Agf.nl",
-   "via": "Google News #15 (arbeidsmarkt)",
-   "sectie": "arbeidsmarkt",
-   "samenvatting": "Nederlandse werkloosheid stijgt naar 4 procent, arbeidsmarktkrapte neemt licht af Agf.nl"
-  },
-  {
-   "titel": "Onafhankelijk platform voor groene vakmensen",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcnVXRXdnQUZyZVBpTEpaNVBSN3hnLTZVY3d2dmNvcXJPczl3Z2REMHFYTENCakJVbXo1bWdUV1FSSFcxX1BBT2lKVGlsWVRNQmdMN3pkZDBQVjh1OW85MXNtd0NtQi1VdGY3bnpUSHpwTUtZdzZMUFBTS2xNc1RSSXJSZXFGWUptcjVoeXNoSFZDVnU1ajZqODc2ZkFSZnpxODFZMG42aExtMFp2LWV2M21KNA?oc=5",
-   "datum": "2026-11-18T11:00:28+00:00",
-   "bron_artikel": "Stad + Groen",
-   "score": 5,
-   "waarom": [
-    "arbeidsmarkt",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Stad + Groen",
-   "via": "Google News #12 (regio)",
-   "sectie": "arbeidsmarkt",
-   "samenvatting": "Onafhankelijk platform voor groene vakmensen Stad + Groen"
-  },
-  {
-   "titel": "CBS legt vinger op zere plek Schiphol: forse economische groei, waar blijven de (goedbetaalde) banen",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWGJyRXFmSDQ4SE9OclUyRi1IVzhKV05qcElhYmlyeTV3WnBuSWtHY3dqTUFvWlpBY1I0N2V0akEwQjA2eVVXV18ybUo0aDRXa2xYUTExY2I4dEppdDM3Y2pTUkFKWEZWN3YwMWNkRzNGMUFDYXNrT1h6Tmx0c1dIUXAzVlAyUUJyWTJrb09qSFg0blJBTFFqZ0R3ejlWTVFXOGJhUlhsVTJGN0VxTlo4YmNn?oc=5",
-   "datum": "2026-11-18T09:16:21+00:00",
-   "bron_artikel": "Vlieghinder",
-   "score": 5,
-   "waarom": [
-    "arbeidsmarkt",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Vlieghinder",
-   "via": "Google News #15 (arbeidsmarkt)",
-   "sectie": "arbeidsmarkt",
-   "samenvatting": "CBS legt vinger op zere plek Schiphol: forse economische groei, waar blijven de (goedbetaalde) banen Vlieghinder"
-  },
-  {
-   "titel": "Aantal vacatures gehandicaptenzorg op recordhoogte",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc3k3NldMQ0Z0Z1ZQQ2Nxa051M25fNkQxdS12OHhzTV9UZUhmczBIVFQ0V3h1dDdMQU5VaXR5QzZfTVlnWUQzbUdvdVFHS2V4SDFRUi1Bc0x3aUZBeW9SbHNucUpUSlUtaXN3R0hLSFMxX2k5ZnE5UDNXbTdkZGNxblBR?oc=5",
-   "datum": "2026-11-18T08:06:18+00:00",
-   "bron_artikel": "Reformatorisch Dagblad",
-   "score": 5,
-   "waarom": [
-    "arbeidsmarkt",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Reformatorisch Dagblad",
-   "via": "Google News #15 (arbeidsmarkt)",
-   "sectie": "arbeidsmarkt",
-   "samenvatting": "Aantal vacatures gehandicaptenzorg op recordhoogte Reformatorisch Dagblad"
-  },
-  {
-   "titel": "Vlaamse land- en tuinbouw zoekt personeel in eigen streek",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZkVLVjlIbUNIZURySzZMazRFdjBJU2JwYklNcFN3LWF0MjVZdExnbHNXb1ZCanhmVXBHRTZTZVJLcXRqVmdPYjhQSVctSHZNRHE4RW9mN0xRY2ViM2stRl9IRzhuOFo4WmozMTMwaHNqM0RMZjd2bnF3YzQ4WGtuRDNKUEdrcjY0WFNFdFYwaWN0Mm5aaWZLNFRDeWVndw?oc=5",
-   "datum": "2026-11-17T10:39:02+00:00",
-   "bron_artikel": "Bloemen- en plantennieuws",
-   "score": 5,
-   "waarom": [
-    "arbeidsmarkt",
-    "gerichte zoekvraag"
-   ],
-   "bron": "Bloemen- en plantennieuws",
-   "via": "Google News #15 (arbeidsmarkt)",
-   "sectie": "arbeidsmarkt",
-   "samenvatting": "Vlaamse land- en tuinbouw zoekt personeel in eigen streek Bloemen- en plantennieuws"
-  },
-  {
-   "titel": "Tesla investeert 3 miljard euro in Europese fabriek voor zelfrijdende taxi’s",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHBGdm1SZUIyTm1yUTM4UC1yR1NqcVJ6Wmg5N0NTXzlLTDdlZ3B0TmE0U04tTzJKaU5paTBYV3hUa01kdHFrQUowSzFwRG5Sd1FLLXhGbkd6dUhLOWd1ZUJzTWNLbUF4cTY5dGlVWTNoY3NlaVhndFRzb1BOd3JmbER5SjJNZmR5dVFtd3A3dzFTTlRq?oc=5",
-   "datum": "2026-11-17T09:05:53+00:00",
-   "bron_artikel": "TW.nl",
-   "score": 5,
-   "waarom": [
-    "bedrijfssignaal",
-    "industrie",
-    "gerichte zoekvraag"
-   ],
-   "bron": "TW.nl",
-   "via": "Google News #3 (regio)",
-   "sectie": "branche",
-   "ook_bij": [
-    "Automotive Online",
-    "Bart Kuijpers Automotive Nieuws"
-   ],
-   "samenvatting": "Tesla investeert 3 miljard euro in Europese fabriek voor zelfrijdende taxi’s TW.nl"
-  },
-  {
-   "titel": "Grohe brengt GIVE-opleiding naar Tilburg",
-   "link": "https://www.installatie.nl/ondernemen/opleiding/grohe-brengt-give-opleiding-naar-tilburg/",
-   "datum": "2026-11-18T06:50:00+00:00",
+   "titel": "Flanders Make zet in op Physical AI en autonome productiesystemen",
+   "link": "https://made-in-europe.nu/2026/11/flanders-make-zet-in-op-physical-ai-en-autonome-productiesystemen/",
+   "datum": "2026-11-27T10:26:17+00:00",
    "bron_artikel": "",
    "score": 4,
    "waarom": [
-    "regio",
+    "arbeidsmarkt",
     "industrie"
    ],
-   "bron": "Installatie.nl",
-   "via": "Installatie.nl",
-   "sectie": "branche",
-   "samenvatting": "Grohe en onderwijsinstelling Yonder zijn op 17 november in Tilburg gestart met het opleidingsprogramma Grohe GIVE. Studenten leren er met..."
+   "bron": "Made-in-Europe",
+   "via": "Made-in-Europe",
+   "sectie": "arbeidsmarkt",
+   "samenvatting": "De Vlaamse maakindustrie staat voor structurele uitdagingen: geopolitieke verschuivingen, kwetsbare toeleveringsketens, hoge energiekosten en een krapte op de arbeidsmarkt. Tijdens het Fast forward 2026 event maakte Flanders Make duidelijk dat afwachten geen optie is. Om concurrerend te blijven ten "
   },
   {
-   "titel": "Sanne Beckers over circulaire en biobased restauratie van het Veerhuis Rotterdam",
-   "link": "https://www.bouwwereld.nl/rubrieken/mijn-eerste/sanne-beckers-over-circulaire-en-biobased-restauratie-van-het-veerhuis-rotterdam/",
-   "datum": "2026-11-16T11:00:00+00:00",
-   "bron_artikel": "",
-   "score": 4,
-   "waarom": [
-    "regio",
-    "industrie"
-   ],
-   "bron": "Bouwwereld",
-   "via": "Bouwwereld",
-   "sectie": "branche",
-   "samenvatting": "Bij de circulaire restauratie van het Veerhuis in Rotterdam zijn biobased isolatie, hergebruikt hout en gereproduceerde drijfstenen toegepast. Duurzaamheidsexpert Sanne Beckers van Nico de Bont licht de bouwtechnische keuzes en de vijf erfgoedprincipes achter de transformatie toe."
-  },
-  {
-   "titel": "Krimp landbouw biedt kansen voor AI en robotisering",
-   "link": "https://linkmagazine.nl/krimp-landbouw-biedt-kansen-voor-ai-en-robotiseringe-concepten/?utm_source=rss&utm_medium=rss&utm_campaign=krimp-landbouw-biedt-kansen-voor-ai-en-robotiseringe-concepten",
-   "datum": "2026-11-20T12:08:58+00:00",
-   "bron_artikel": "",
-   "score": 3,
-   "waarom": [
-    "bedrijfssignaal",
-    "industrie"
-   ],
-   "bron": "Link Magazine",
-   "via": "Link Magazine",
-   "sectie": "branche",
-   "samenvatting": "De Nederlandse agrarische sector krimpt de komende jaren verder. Volgens ABN AMRO daalt het productievolume in 2026 met 3 procent, gevolgd door een krimp van 0,5 procent in 2027 en 1 procent in 2028. Tegelijkertijd neemt de behoefte aan automatisering, kunstmatige intelligentie en robotisering toe o"
-  },
-  {
-   "titel": "TD Installatietechniek sluit aan bij InstalCenter",
-   "link": "https://www.installatie.nl/nieuws/td-installatietechniek-sluit-aan-bij-instalcenter/",
-   "datum": "2026-11-20T06:30:00+00:00",
+   "titel": "Interduct neemt Ventilatie Service Nederland over",
+   "link": "https://www.installatie.nl/nieuws/interduct-neemt-ventilatie-service-nederland-over/",
+   "datum": "2026-11-27T12:00:53+00:00",
    "bron_artikel": "",
    "score": 3,
    "waarom": [
@@ -604,12 +563,12 @@
    "bron": "Installatie.nl",
    "via": "Installatie.nl",
    "sectie": "branche",
-   "samenvatting": "TD Installatietechniek uit Valkenswaard heeft zich aangesloten bij InstalCenter. Het bedrijf krijgt daarmee toegang tot de kennis en ondersteuning van..."
+   "samenvatting": "Interduct heeft Ventilatie Service Nederland (VSN) uit Almere overgenomen. Met de overname breidt de groep haar capaciteit uit voor de..."
   },
   {
-   "titel": "Aantal mkb-maakbedrijven neemt af terwijl omzet industrie groeit",
-   "link": "https://www.vraagenaanbod.nl/aantal-mkb-maakbedrijven-neemt-af-terwijl-omzet-industrie-groeit/",
-   "datum": "2026-11-19T10:47:00+00:00",
+   "titel": "Hollandia en Solidd met elkaar in zee",
+   "link": "https://www.vraagenaanbod.nl/hollandia-en-solidd-bundelen-productiecapaciteit-voor-grote-staalconstructies/",
+   "datum": "2026-11-26T08:38:48+00:00",
    "bron_artikel": "",
    "score": 3,
    "waarom": [
@@ -619,60 +578,73 @@
    "bron": "Vraag en Aanbod",
    "via": "Vraag en Aanbod",
    "sectie": "branche",
-   "samenvatting": "De Nederlandse industrie heeft in het derde kwartaal van 2026 aanzienlijk meer omzet behaald dan een jaar eerder. Vooral de machine-industrie laat ook nu sterke groei zien, terwijl de metaalindustrie achterblijft. Tegelijkertijd blijkt uit de nieuwe cijfers van het CBS dat het aantal mkb-bedrijven i"
+   "samenvatting": "Staalconstructiebedrijven Hollandia Infra en Solidd Steel Structures gaan hun productiecapaciteit en technische kennis combineren. Onder de nieuwe naam Solidd Offshore richten de bedrijven zich op de productie van staalconstructies en geïntegreerde mechanische systemen voor de offshore-industrie. De"
   },
   {
-   "titel": "Installateurs krijgen duizenden vragen over einde salderen",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVgxY0gteUdTTWFvMGJtQ2xzdDNkX0EwMWlZWGM5UVFSSHRHSkVpN0hfRVlrR0xTQm9BMFppWE9uUjFxU2ZKNFprY0FOcWs2Nlp2T1VSenVEWldKdkx4bUlMODRlLW9xdEZ3Yll1d3NRRUdtMF9wclFCWW5WVXF0VENNSHhySHhYcUJKclE4bEk4dnVfc3k2NHZaN28wSU1qdV8tRUlnSHBYRHU4UXc?oc=5",
-   "datum": "2026-11-19T10:25:20+00:00",
-   "bron_artikel": "Installatie.nl",
+   "titel": "In zeven stappen naar een autonoom werkende fabriek",
+   "link": "https://made-in-europe.nu/2026/11/in-zeven-stappen-naar-een-autonoom-werkende-fabriek/",
+   "datum": "2026-11-25T13:29:56+00:00",
+   "bron_artikel": "",
    "score": 3,
    "waarom": [
-    "industrie",
-    "gerichte zoekvraag"
+    "bedrijfssignaal",
+    "industrie"
+   ],
+   "bron": "Made-in-Europe",
+   "via": "Made-in-Europe",
+   "sectie": "branche",
+   "samenvatting": "De autonome fabriek begint bij de directie van het bedrijf: deze moet bewust worden van de noodzaak en de kansen zien. Pas daarna komen de concrete veranderingen en investeringen die uiteindelijk tot een autonome verspanende fabriek leiden. De eerste stap is daarmee misschien wel de belangrijkste va"
+  },
+  {
+   "titel": "Volle orderboeken, toch geen groei",
+   "link": "https://www.installatie.nl/ondernemen/personeel/volle-orderboeken-toch-geen-groei/",
+   "datum": "2026-11-24T13:35:21+00:00",
+   "bron_artikel": "",
+   "score": 3,
+   "waarom": [
+    "bedrijfssignaal",
+    "industrie"
    ],
    "bron": "Installatie.nl",
-   "via": "Google News #6 (regio)",
+   "via": "Installatie.nl",
    "sectie": "branche",
-   "samenvatting": "Installateurs krijgen duizenden vragen over einde salderen Installatie.nl"
+   "samenvatting": "Aan werk geen gebrek. Toch lukt het technische mkb-bedrijven lang niet altijd om door te groeien. Volgens het Krachtteam speelt..."
   },
   {
-   "titel": "Joris Raaijmakers en Olivier Huyzer (Morrow): ‘It’s the will, not the skill’",
-   "link": "https://www.recruitmenttech.nl/2026/11/18/joris-raaijmakers-en-olivier-huyzer-morrow-its-the-will-not-the-skill/",
-   "datum": "2026-11-18T09:10:00+00:00",
-   "bron_artikel": "",
-   "score": 3,
-   "waarom": [
-    "arbeidsmarkt"
-   ],
-   "bron": "Recruitmenttech",
-   "via": "Recruitmenttech",
-   "sectie": "vak",
-   "samenvatting": "Een generiek diploma, tweehonderd vacatures en geen idee welke baan écht past. Het kersverse Morrow wil die twijfel bij studenten en starters wegnemen met een test van twaalf vragen, ontwikkeld met neurowetenschappers. Founder Joris Raaijmakers en Olivier Huyzer vertellen waarom die test kijkt naar "
-  },
-  {
-   "titel": "Consent en uitlegbaarheid worden functies van recruitmentsoftware",
-   "link": "https://www.recruitmenttech.nl/2026/11/20/consent-en-uitlegbaarheid-worden-functies-van-recruitmentsoftware/",
-   "datum": "2026-11-20T08:33:00+00:00",
+   "titel": "Dit is het programma van het gratis online Staffing_Event op 9 december",
+   "link": "https://www.recruitmenttech.nl/2026/11/27/dit-is-het-programma-van-het-gratis-online-staffing_event-op-9-december/",
+   "datum": "2026-11-27T09:18:00+00:00",
    "bron_artikel": "",
    "score": 0,
    "waarom": [],
    "bron": "Recruitmenttech",
    "via": "Recruitmenttech",
    "sectie": "vak",
-   "samenvatting": "Een SmartRecruiters-update laat zien hoe privacy, consent en uitlegbare AI steeds vaker als concrete softwarefuncties in het ATS terechtkomen."
+   "samenvatting": "Op woensdag 9 december 2026 vindt het Recruitment Tech Staffing_Event plaats. Tijdens dit gratis online event nemen vier experts je in 90 minuten mee in de belangrijkste technologische ontwikkelingen binnen de staffingbranche. Van AI en digitale transformatie tot het optimaal benutten van je kandida"
   },
   {
-   "titel": "Dit is de aftermovie van Recruitment Tech ATS_Day 2026",
-   "link": "https://www.recruitmenttech.nl/2026/11/19/dit-is-de-aftermovie-van-recruitment-tech-ats_day-2026/",
-   "datum": "2026-11-19T08:42:00+00:00",
+   "titel": "AI-recruitment is niet voor iedere kandidaat hetzelfde: onderzoek wijst op neurodiversiteit",
+   "link": "https://www.recruitmenttech.nl/2026/11/26/ai-recruitment-is-niet-voor-iedere-kandidaat-hetzelfde-onderzoek-wijst-op-neurodiversiteit/",
+   "datum": "2026-11-26T08:25:00+00:00",
    "bron_artikel": "",
    "score": 0,
    "waarom": [],
    "bron": "Recruitmenttech",
    "via": "Recruitmenttech",
    "sectie": "vak",
-   "samenvatting": "Op woensdag 11 november vond in Utrecht de eerste editie van Recruitment Tech ATS_Day plaats. Een dag vol waardevolle gesprekken, nieuwe inzichten en ontmoetingen tussen werkgevers, ATS-leveranciers en onafhankelijke experts. Tijdens ATS_Day draaide alles om het selecteren, evalueren en optimalisere"
+   "samenvatting": "Onderzoek onder 324 kandidaten laat zien dat neurodivergente en neurotypische sollicitanten AI-recruitmentsystemen verschillend ervaren."
+  },
+  {
+   "titel": "Kritisch op AI in selectie? Graag. Maar wees dan ook kritisch op het alternatief",
+   "link": "https://www.recruitmenttech.nl/2026/11/25/kritisch-op-ai-in-selectie-graag-maar-wees-dan-ook-kritisch-op-het-alternatief/",
+   "datum": "2026-11-25T08:42:00+00:00",
+   "bron_artikel": "",
+   "score": 0,
+   "waarom": [],
+   "bron": "Recruitmenttech",
+   "via": "Recruitmenttech",
+   "sectie": "vak",
+   "samenvatting": "Jelle Geertsma (LTP) pleit voor een kritische blik op AI in selectie, maar ook op traditionele interviews, bias en de rol van de psycholoog."
   }
  ]
 }
