@@ -1,9 +1,9 @@
-// Weekly news v2 — automatisch bijgewerkt op 2026-12-07T05:10:56.597597+00:00 (weekly/nieuws.py)
+// Weekly news v2 — automatisch bijgewerkt op 2026-12-14T05:12:14.459028+00:00 (weekly/nieuws.py)
 const newsData = {
   "meta": {
-    "week": 50,
+    "week": 51,
     "jaar": 2026,
-    "opgehaald": "2026-12-07T05:10:56.597597+00:00",
+    "opgehaald": "2026-12-14T05:12:14.459028+00:00",
     "vensterDagen": 8,
     "bronnen": [
       {
@@ -22,7 +22,7 @@ const newsData = {
         "naam": "Metaal Magazine",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 7
+        "vers": 4
       },
       {
         "naam": "Vraag en Aanbod",
@@ -40,13 +40,13 @@ const newsData = {
         "naam": "Installatie.nl",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 10
+        "vers": 21
       },
       {
         "naam": "Bouwwereld",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 11
+        "vers": 8
       },
       {
         "naam": "Technisch Weekblad",
@@ -64,7 +64,7 @@ const newsData = {
         "naam": "Personeelsnet",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 4
+        "vers": 6
       },
       {
         "naam": "Trends in HR",
@@ -82,49 +82,49 @@ const newsData = {
         "naam": "Recruitmenttech",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 10
+        "vers": 6
       },
       {
         "naam": "Google News #1 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 6
+        "vers": 3
       },
       {
         "naam": "Google News #2 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 2
+        "vers": 6
       },
       {
         "naam": "Google News #3 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 24
+        "vers": 16
       },
       {
         "naam": "Google News #4 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 10
+        "vers": 30
       },
       {
         "naam": "Google News #5 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 5
+        "vers": 9
       },
       {
         "naam": "Google News #6 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 7
+        "vers": 5
       },
       {
         "naam": "Google News #7 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 4
+        "vers": 3
       },
       {
         "naam": "Google News #8 (regio)",
@@ -136,7 +136,7 @@ const newsData = {
         "naam": "Google News #9 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 2
+        "vers": 6
       },
       {
         "naam": "Google News #10 (regio)",
@@ -148,19 +148,19 @@ const newsData = {
         "naam": "Google News #11 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 11
+        "vers": 19
       },
       {
         "naam": "Google News #12 (regio)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 18
+        "vers": 14
       },
       {
         "naam": "Google News #13 (arbeidsmarkt)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 2
+        "vers": 9
       },
       {
         "naam": "Google News #14 (arbeidsmarkt)",
@@ -172,19 +172,19 @@ const newsData = {
         "naam": "Google News #15 (arbeidsmarkt)",
         "uitkomst": "gevonden",
         "status": 200,
-        "vers": 17
+        "vers": 23
       }
     ]
   },
   "topArticles": [
     {
       "rank": 1,
-      "title": "Elf Brabantse bedrijven failliet, machinebouwer legt het loodje na 121 jaar: 42 werknemers in onzekerheid",
+      "title": "Mondi zet sluiting van fabriek in Breda in gang, personeel vreest voor baanverlies",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPakhjbWhSbmpPVFBPSWlHbEpINVJqSUtTQlJmZUxwRTd1VjBRQnRMUUF1RV9nN1p0OEU2Wm5RajhZaEpfXzI4Z1F3aEUzNGZvQXJ3bUw4aF91M3lUTW5lWGVHN1c2MUV4Um43OGE0Snd1UjJfbm5oelIwRjMwNVBycjhLSVVZeTFOLVFYMk9keGxVQjdEeGJxSWFWcDZodHNxLTVHdVhmeV90WUxSV0RoMmdJYk1jcm96dlJFYTBpMXB4dmJMeFQxUG9CRmVydEJkMTYzYU1n?oc=5",
-      "source": "ed.nl",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS2NVQkhkZkFMOXZvSndYUm1YSWRuZ2JZakJvUVNndU1CYXpxeTZlRThkMC1KWjVNSk4wZnRaaE9VVXdPaFhSUm93Q0Q0VTZYbFNaRnJleXdETmtrSDVrdm56dHdZd0ZyVE9rZ0dQeHNpUTduckJJTWZybl9vZlItbWJseVo2RmUtS01LNW4zS2R5UGFVbThCRk1JVGZNODFHZzI5aGVFLVh5MnY3ZnRLTkZ3OVE1UTM2ZjdiNEltWkpxV0s2Y285dzhlUUFXUEc4N1BsU0IyOHQ?oc=5",
+      "source": "Drimble",
       "category": "Bedrijfssignalen in de regio",
-      "date": "2 dec 2026",
+      "date": "13 dec 2026",
       "why": [
         "arbeidsmarkt",
         "regio",
@@ -192,34 +192,33 @@ const newsData = {
         "industrie"
       ],
       "alsoAt": [
-        "De Gelderlander"
+        "AD.nl",
+        "BN DeStem"
       ]
     },
     {
       "rank": 2,
-      "title": "Omoda Brands sluit Wehkamp-kantoor Zwolle, 203 banen weg en verhuizing naar Rotterdam",
+      "title": "Adriaansen Onderhoud zoekt vakmensen!",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEh4R3dSMnE3YUJzX3pLT3c2SVd3VDM2ZVVJVS1CX3MzU0RIMC1MbkhaT2dadjl3eVhON1MxX1NlR3E4NHpBTGpRTldjd1hONWdYNFpzS2VPblBPZldKeWtmVU14MFEwYmdleFpqckFRLVJtRlFub1pLa0JzSkdJc1VGN19UYTJTUmZhalV0ZmtMczNlSVU0?oc=5",
-      "source": "Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3l3a3JXNXJSTW5zYzdicTR4R2p3WGRmUFA2MmVFeFJEVV93cnlURUpiSXF5amJCeW5aWEd1dHZ3SWpNZnZyNzRiZkx1SWE5RWktcFRjdDcyQUJpVURyQUdxai1QbWR0Tm1QUlJXZDRQSDhFOUJyeVZLX0xHQ2lRNUNENGxHZjV5V21PamZLZ1JhekU?oc=5",
+      "source": "Delft op zondag",
       "category": "Bedrijfssignalen in de regio",
-      "date": "2 dec 2026",
+      "date": "13 dec 2026",
       "why": [
         "arbeidsmarkt",
         "regio",
-        "bedrijfssignaal"
+        "industrie"
       ],
-      "alsoAt": [
-        "RTV Focus"
-      ]
+      "alsoAt": []
     },
     {
       "rank": 3,
-      "title": "Fresenius krijgt miljoenen voor aanpak personeelstekorten en onderwijsplannen",
+      "title": "Kraamzorg Emmen: Paulien (38) over personeelstekort",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3M2NUtLYndna3ZHbl9Ha2U2Z3Y5WlpLWllXYkZaa182X1hiMWpESHBuR3F2czFZdEZQWGFia3hZN1pGeDd4Q3daRWlCNlkwWEZ1eEY3T3pHWFBmZG1zbjdyMVRJMXBoai1UaVF5UERaZDZwTEdHelA0Z0E0VlBKSHNKWUxJOFJ3ekRNOXY5czZJSk1iVXlKVlJ1cXhiVjhOandKelBYUnY2eFFWNGJzOTdVamhtOHpDTmJN?oc=5",
-      "source": "RTV Drenthe",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaW5iTVItOGVSQ2JFZ1dtUFJfZlJuWTVoeGVXSzlBVHhKLVBxZWR1RmQ3RHQwYk9uLTVVX2V3TC0xd1JkMDFiajRFNUVOcmNUN3paejgyeFhUV184QVh1QkZaYzIyZElBb0tHaW91RVZ4NWMwMjdfS3I1UkRBV0p2dVhCVHpyZjFqRWo1bXVnSnh3TmFsQ2M4ZTFsRmJPM0pwQU5RRE1sdlVnQjB0WUhhNERwNGFDbkRGUDU5RHhaZTBLN0k4cjhRVy1QWlgtOXdxdloxU2Jtc0NZYXRidEdhYTNpYVFPTkpYd2tCRl9tY3lUVlZ3eXlVSUV6cGM4c2xzMENYV1RreWI4SllQcngxS1dENm5UVXc?oc=5",
+      "source": "DVHN",
       "category": "Bedrijfssignalen in de regio",
-      "date": "2 dec 2026",
+      "date": "10 dec 2026",
       "why": [
         "arbeidsmarkt",
         "regio"
@@ -228,12 +227,29 @@ const newsData = {
     },
     {
       "rank": 4,
-      "title": "Grote reorganisatie bij Omoda: Zwolle wordt nog belangrijker voor nieuwe eigenaar van Wehkamp",
+      "title": "Ventilatie Techniek Brabant investeert in Dener vlakbedlaser Smart",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZW5ldHdDLUp6RU0tcnJXTkYwaHRNQVc4VkwxR2Y1Y2NONlVKVWpuazd5N0ZnTGxlblRhV0tqWS01MXp0YmtacUJIdXBvWW5RaW1DUjliME5lanA2YnZyZjBGMXlMaG4wN2JSU1lGbEJMYXVyVVFueklncml3NVFGV0R3YXhPVkNYWkJ4ZDNMdVFWREl6QjRmcGpVVHN6ZW0wYWhuU25IRFhaUjFTOGpRZENUVWZVeG9fUDhGN3lkX1dlamVLNkE5TEYxZENpOFE?oc=5",
-      "source": "de Stentor",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWxvOWxvY1YxZXhuSnczSlBVSmtaYnl5ajZidXJPVEdqbHpnZmJYREtnT1NWdExiNzA5YnNZd0xlMGc3NDBEVVh3V0ZEa2ZpM2VuV2szMmwyZk1kTkwwcTY3TE9ITlJJdGVhU05ha0owZV9xRFM1aUhRV0N2dTV4cmpCV0RRbG5lSGNHT3Z0M1lTNVhCQ3VrX0Q5OA?oc=5",
+      "source": "MetaalNieuws",
       "category": "Bedrijfssignalen in de regio",
-      "date": "1 dec 2026",
+      "date": "9 dec 2026",
+      "why": [
+        "regio",
+        "bedrijfssignaal",
+        "industrie"
+      ],
+      "alsoAt": [
+        "Metaalnieuws"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Flevoland telt 34 faillissementen in drie maanden, minstens 68 banen weg",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2xnWjdCUFNMXy1ackJNZGIxZjVUZ3hJb3NUS2pYU1UyREtjQWhKZzNUUW41SVRkbjFmUXI0bVA3SHcyendkWXJIajRlQkl6UWVJTk1oSF9PUlQtNjJNbkJZV2NGTUVnLUVUbElUdU85WjRYYXFOdXNhbDBJVTdRblpUUHp3T2VyOUdmWmxMTDZvb09oMnBDRFdaWGt4amlNOE1uTEp0UDAzeFFvR2RFOTNXbXlWYy1EZjBBN2tB?oc=5",
+      "source": "Faillissementsdossier",
+      "category": "Bedrijfssignalen in de regio",
+      "date": "9 dec 2026",
       "why": [
         "arbeidsmarkt",
         "regio"
@@ -241,73 +257,55 @@ const newsData = {
       "alsoAt": []
     },
     {
-      "rank": 5,
-      "title": "Eindhoven kapt ruim veertig bomen voor uitbreiding van Philips Stadion",
-      "description": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWhhekd6WjBtRHlaaWUzV0dSR0JJU2VVbFBrWTFyWGkydFlHbDFlUEU4elRwYno4S2Nzckc1ekNqUkZ1TG1pRkdBalF6Yi1BOXVxLUk1Y3lSeVVIVGQtdkN0dHlqV25odUVabDctb3RBUTNIUGw0NlFncVhGSkItX0QxVVJvR0RDaFRBSlFGWTNSVWRnN1JXSHVjWVdTdDhobjJIazJ2cHBzOVhp?oc=5",
-      "source": "Brabants Dagblad",
-      "category": "Bedrijfssignalen in de regio",
-      "date": "4 dec 2026",
-      "why": [
-        "regio",
-        "bedrijfssignaal"
-      ],
-      "alsoAt": [
-        "AD.nl"
-      ]
-    },
-    {
       "rank": 6,
-      "title": "Hoogste punt uitbreiding Hospice Zwolle",
+      "title": "Praat mee over het functiehuis, de cao en actuele ontwikkelingen bij Prysmian Delft!",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWNvX0g5Y094Nl9kdFU5WVVNSUI2cl95Y2ZZMmxxTHp5eDNwclZfbmdoZmY1V3BLYVoxQVE0MWc0ZGVKNnpzT2dRTU04ODQtcFpsWDRXTmNDdG9VbmZ5Qk1qbHFPRXFaMFZwOEFoaThxWTRQU2dPdmFSWm9SanJlQWZBZXhRakxsZ3pFZEdoVzdZMzR2cDZwVy1jQXI?oc=5",
-      "source": "De Stadskoerier",
-      "category": "Bedrijfssignalen in de regio",
-      "date": "4 dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNGNOaWJscnpoTlFDZjROV0RnQlZ2N2w4dmVfUWthZTRNSEpkbjhCU3d3Si1vQ2xoaXVsdkdLZDdlUDJoNlJBMS13XzN0OC1BZkhwcnprN2JsdmFhbUthNjczZ2xTak41UkJ2di1rVG8wSXpmYWtvSzlselBvWWxtaHhySktRVUNBd1o5RlFtaWZFMGFFYkdCZk5CTlQ4WVM1X1VhX1VPblREM3Nhd0VpQkNKOVVXaVNROS03ZHg4UjFJSGtXYkJhRW9iTF9VcWhOUk1rQUdObmEzbnd3SVYtMVRBMGlZUkc0MkRXZQ?oc=5",
+      "source": "CNV Vakmensen",
+      "category": "Arbeidsmarkt en cao",
+      "date": "9 dec 2026",
       "why": [
-        "regio",
-        "bedrijfssignaal"
+        "arbeidsmarkt",
+        "regio"
       ],
       "alsoAt": []
     },
     {
       "rank": 7,
-      "title": "Het Rijk investeert miljoenen in natuurherstel Brabantse Wal",
+      "title": "Langdurige storingen openbare verlichting in Gelderland door weersextremen en personeelstekort",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR19TYW03RGk5ekMtZDlKZVMwNEtFaE5YMWh3ZDhVY2FBdTRtbTY4ZEZPTmZ0U0V0d2czSGoxN3gwUGNVZE5vOS1KZEVsYW1KSWJQYUVJSWhNTnV6NlRKN1dya1dPYUpYOWhRa1VCU2E3RUgteDVvY1JUZGJXUEJyQThHdS0zbUVlVUdYbnRNdVVxUkVaUkRtMHdOU2tYSHE0RXZvNUcyVnRudw?oc=5",
-      "source": "BN DeStem",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckdEU1pfTWpXM2lmeUNHTE52eTBsUGZCYzJvNlBnYk9DdUxYRUVjaGlFeHdlNjVLWXhaZ3IyalNjOGlzZVpyUlREWEZPeTk2M05ObnRYOWtiSnZMa3IyUUQwYlVSak1lTVdWSmxsR2xKbDFMa0ZKOUZWT1RQblF4XzVxVlh6RUs5WEpVYy1aaGR3RlFGMG5sSnJnOXc?oc=5",
+      "source": "Head Topics",
       "category": "Bedrijfssignalen in de regio",
-      "date": "3 dec 2026",
+      "date": "9 dec 2026",
       "why": [
-        "regio",
-        "bedrijfssignaal"
+        "arbeidsmarkt",
+        "regio"
       ],
       "alsoAt": []
     },
     {
       "rank": 8,
-      "title": "Elf Brabantse bedrijven failliet, waaronder bekroond bedrijf dat drankkartons een tweede leven gaf",
+      "title": "Breda bespreekt aanpak personeelstekort en gebrek aan stageplaatsen",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTTJfbjluX09jTmlJNTNjMzVHc1RVSDBGX1hfR1dtQjZaSzhQcGtLRkNsTTJiZFFvUW5sS3YwazBwb056bDJuUG4teDZORnZQeEo1Qk4zQ2VfbjQxSEswb2FHZkZab1VTTDNRYXRJTkJMTzdJVXFtVHQyTE9UcExoNWVVT1NucG5DczZYZ3Z4cG4wX1cxSjBRYWoxXzFycHdqMGo0WXp6czJNOUlOSVBfdHZuOXcyZHBvMTNnRy1WWExkbnJ5WHFZck9oNE1MQ3VLUXJTb2U1RQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdG5KOXNVcExqbXdQYzlzdVpCa3NGeWhoN280VmVpQlQ1dlZnMTVDTE5tZTFJTXEwQ1UwTzVaNTJaMFYtZ2c2RDZYdzJXalVmVnFVbTZ1UVJFQ2tOc3ZWb1FBcFpud1pWQ0VGVVhCU3NNZWpOODNobVdSaFVSYVVvNU1EQTNBaGo0NjlYN1pHZmpHbXJURjdmc3dvZ0ppUzhlc2dkSkZiem1rZVU?oc=5",
       "source": "BN DeStem",
       "category": "Bedrijfssignalen in de regio",
-      "date": "2 dec 2026",
+      "date": "7 dec 2026",
       "why": [
-        "regio",
-        "bedrijfssignaal"
+        "arbeidsmarkt",
+        "regio"
       ],
-      "alsoAt": [
-        "De Gelderlander"
-      ]
+      "alsoAt": []
     },
     {
       "rank": 9,
-      "title": "Analyse: sluiting vliegveld Rotterdam kan maatschappij helpen",
+      "title": "F-35, Patriot en drones: GKN Fokker Hoogeveen groeit in Defensie",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTGhQWjVUb0lJSlptUkpnQkNUbkY4dnBDakJtOTB2OUItd3hfalhKWDBCYjdYQTl6NXdaX3RVeVc3LWhVZDlJdE0yLWNRRlUwWG41UTFMMXNJbDdwb29FN1BVUmo?oc=5",
-      "source": "Architectenweb",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd1FYcEJCLWdfTkQ5VVRlbVdVal8wMnZlQlBKRDZvY19CMWI3cVZ2UjlqTjVtN0FWN19VbVp4VDV6d0pUdDctTWxxcENueURTM3NPRXZtajhVbTlXcWtkNU1ScmNyUFhLZlhsam4zZi1RcjFGd3d1LWpJNm9HNXpNSmZ5RVA1UmxSRnBNcmJZRVpTaTM4aTJwbjdhZjM0WjgyUmFhT284U1U0YjRkeDd2QV9CUVlac0Z5c25OMW51RTQ3UV9fWWxaRmxsVEszQ0FlTGJucmI3NDdCWE43YXJPSGZRVUpRTDhxSmc0UHBseXJJZXZicjFzai1tbFF1RXlaMFJsbg?oc=5",
+      "source": "DVHN",
       "category": "Bedrijfssignalen in de regio",
-      "date": "2 dec 2026",
+      "date": "11 dec 2026",
       "why": [
         "regio",
         "bedrijfssignaal"
@@ -316,12 +314,12 @@ const newsData = {
     },
     {
       "rank": 10,
-      "title": "Sluiting Splendorfabriek van de baan: kort geding afgelast",
+      "title": "Sluiting Vredestein Enschede leidde tot leveringsproblemen",
       "description": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUJscF9oeWZlNVI3T1M5NFpmWk16Z210N0NlREczQlNYdDU1NDI2NXJURmVMejJHNjkxTkN0V0ZZYjgyUDdNWkk4bDBZdGh0Q1FaQTVLTHgxZThGXzJYNWZGYm5jaUVNY2NHQ2lyeDBIaXRsOGk3dXdOX2RmSzZtT052SVE0bkx2VHl5SWlOYm82Wnh0N3c?oc=5",
-      "source": "Omroep Gelderland",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2Q2OGE3bHJfOGgzQVpUcENtT1ktOFlRb1lUR295Z29Vd0V1TU9KbFptWElhRmsyRUkwODhGeTlNek5MNWgzdG5CT3dnYUpVWmpPSGNtc3I0RWRIWEN3djFxV2JyRGpiRjJOR1hWQXRlSkRVQnJnUWZQN3VaUDdodE43ZlRPR3pUai1BQjVCcFk2Q1pPNlVndjF0c1QyVmt0X1pMajln?oc=5",
+      "source": "Bandenportaal",
       "category": "Bedrijfssignalen in de regio",
-      "date": "30 nov 2026",
+      "date": "9 dec 2026",
       "why": [
         "regio",
         "bedrijfssignaal"
@@ -335,12 +333,12 @@ const newsData = {
       "priority": true,
       "articles": [
         {
-          "title": "Elf Brabantse bedrijven failliet, machinebouwer legt het loodje na 121 jaar: 42 werknemers in onzekerheid",
+          "title": "Mondi zet sluiting van fabriek in Breda in gang, personeel vreest voor baanverlies",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPakhjbWhSbmpPVFBPSWlHbEpINVJqSUtTQlJmZUxwRTd1VjBRQnRMUUF1RV9nN1p0OEU2Wm5RajhZaEpfXzI4Z1F3aEUzNGZvQXJ3bUw4aF91M3lUTW5lWGVHN1c2MUV4Um43OGE0Snd1UjJfbm5oelIwRjMwNVBycjhLSVVZeTFOLVFYMk9keGxVQjdEeGJxSWFWcDZodHNxLTVHdVhmeV90WUxSV0RoMmdJYk1jcm96dlJFYTBpMXB4dmJMeFQxUG9CRmVydEJkMTYzYU1n?oc=5",
-          "source": "ed.nl",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS2NVQkhkZkFMOXZvSndYUm1YSWRuZ2JZakJvUVNndU1CYXpxeTZlRThkMC1KWjVNSk4wZnRaaE9VVXdPaFhSUm93Q0Q0VTZYbFNaRnJleXdETmtrSDVrdm56dHdZd0ZyVE9rZ0dQeHNpUTduckJJTWZybl9vZlItbWJseVo2RmUtS01LNW4zS2R5UGFVbThCRk1JVGZNODFHZzI5aGVFLVh5MnY3ZnRLTkZ3OVE1UTM2ZjdiNEltWkpxV0s2Y285dzhlUUFXUEc4N1BsU0IyOHQ?oc=5",
+          "source": "Drimble",
           "category": "Bedrijfssignalen in de regio",
-          "date": "2 dec 2026",
+          "date": "13 dec 2026",
           "why": [
             "arbeidsmarkt",
             "regio",
@@ -348,32 +346,73 @@ const newsData = {
             "industrie"
           ],
           "alsoAt": [
-            "De Gelderlander"
+            "AD.nl",
+            "BN DeStem"
           ]
         },
         {
-          "title": "Omoda Brands sluit Wehkamp-kantoor Zwolle, 203 banen weg en verhuizing naar Rotterdam",
+          "title": "Adriaansen Onderhoud zoekt vakmensen!",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEh4R3dSMnE3YUJzX3pLT3c2SVd3VDM2ZVVJVS1CX3MzU0RIMC1MbkhaT2dadjl3eVhON1MxX1NlR3E4NHpBTGpRTldjd1hONWdYNFpzS2VPblBPZldKeWtmVU14MFEwYmdleFpqckFRLVJtRlFub1pLa0JzSkdJc1VGN19UYTJTUmZhalV0ZmtMczNlSVU0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3l3a3JXNXJSTW5zYzdicTR4R2p3WGRmUFA2MmVFeFJEVV93cnlURUpiSXF5amJCeW5aWEd1dHZ3SWpNZnZyNzRiZkx1SWE5RWktcFRjdDcyQUJpVURyQUdxai1QbWR0Tm1QUlJXZDRQSDhFOUJyeVZLX0xHQ2lRNUNENGxHZjV5V21PamZLZ1JhekU?oc=5",
+          "source": "Delft op zondag",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "13 dec 2026",
+          "why": [
+            "arbeidsmarkt",
+            "regio",
+            "industrie"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Kraamzorg Emmen: Paulien (38) over personeelstekort",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOaW5iTVItOGVSQ2JFZ1dtUFJfZlJuWTVoeGVXSzlBVHhKLVBxZWR1RmQ3RHQwYk9uLTVVX2V3TC0xd1JkMDFiajRFNUVOcmNUN3paejgyeFhUV184QVh1QkZaYzIyZElBb0tHaW91RVZ4NWMwMjdfS3I1UkRBV0p2dVhCVHpyZjFqRWo1bXVnSnh3TmFsQ2M4ZTFsRmJPM0pwQU5RRE1sdlVnQjB0WUhhNERwNGFDbkRGUDU5RHhaZTBLN0k4cjhRVy1QWlgtOXdxdloxU2Jtc0NZYXRidEdhYTNpYVFPTkpYd2tCRl9tY3lUVlZ3eXlVSUV6cGM4c2xzMENYV1RreWI4SllQcngxS1dENm5UVXc?oc=5",
+          "source": "DVHN",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "10 dec 2026",
+          "why": [
+            "arbeidsmarkt",
+            "regio"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Ventilatie Techniek Brabant investeert in Dener vlakbedlaser Smart",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWxvOWxvY1YxZXhuSnczSlBVSmtaYnl5ajZidXJPVEdqbHpnZmJYREtnT1NWdExiNzA5YnNZd0xlMGc3NDBEVVh3V0ZEa2ZpM2VuV2szMmwyZk1kTkwwcTY3TE9ITlJJdGVhU05ha0owZV9xRFM1aUhRV0N2dTV4cmpCV0RRbG5lSGNHT3Z0M1lTNVhCQ3VrX0Q5OA?oc=5",
+          "source": "MetaalNieuws",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "9 dec 2026",
+          "why": [
+            "regio",
+            "bedrijfssignaal",
+            "industrie"
+          ],
+          "alsoAt": [
+            "Metaalnieuws"
+          ]
+        },
+        {
+          "title": "Flevoland telt 34 faillissementen in drie maanden, minstens 68 banen weg",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2xnWjdCUFNMXy1ackJNZGIxZjVUZ3hJb3NUS2pYU1UyREtjQWhKZzNUUW41SVRkbjFmUXI0bVA3SHcyendkWXJIajRlQkl6UWVJTk1oSF9PUlQtNjJNbkJZV2NGTUVnLUVUbElUdU85WjRYYXFOdXNhbDBJVTdRblpUUHp3T2VyOUdmWmxMTDZvb09oMnBDRFdaWGt4amlNOE1uTEp0UDAzeFFvR2RFOTNXbXlWYy1EZjBBN2tB?oc=5",
+          "source": "Faillissementsdossier",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "9 dec 2026",
+          "why": [
+            "arbeidsmarkt",
+            "regio"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Langdurige storingen openbare verlichting in Gelderland door weersextremen en personeelstekort",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNckdEU1pfTWpXM2lmeUNHTE52eTBsUGZCYzJvNlBnYk9DdUxYRUVjaGlFeHdlNjVLWXhaZ3IyalNjOGlzZVpyUlREWEZPeTk2M05ObnRYOWtiSnZMa3IyUUQwYlVSak1lTVdWSmxsR2xKbDFMa0ZKOUZWT1RQblF4XzVxVlh6RUs5WEpVYy1aaGR3RlFGMG5sSnJnOXc?oc=5",
           "source": "Head Topics",
           "category": "Bedrijfssignalen in de regio",
-          "date": "2 dec 2026",
-          "why": [
-            "arbeidsmarkt",
-            "regio",
-            "bedrijfssignaal"
-          ],
-          "alsoAt": [
-            "RTV Focus"
-          ]
-        },
-        {
-          "title": "Fresenius krijgt miljoenen voor aanpak personeelstekorten en onderwijsplannen",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3M2NUtLYndna3ZHbl9Ha2U2Z3Y5WlpLWllXYkZaa182X1hiMWpESHBuR3F2czFZdEZQWGFia3hZN1pGeDd4Q3daRWlCNlkwWEZ1eEY3T3pHWFBmZG1zbjdyMVRJMXBoai1UaVF5UERaZDZwTEdHelA0Z0E0VlBKSHNKWUxJOFJ3ekRNOXY5czZJSk1iVXlKVlJ1cXhiVjhOandKelBYUnY2eFFWNGJzOTdVamhtOHpDTmJN?oc=5",
-          "source": "RTV Drenthe",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "2 dec 2026",
+          "date": "9 dec 2026",
           "why": [
             "arbeidsmarkt",
             "regio"
@@ -381,12 +420,12 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Grote reorganisatie bij Omoda: Zwolle wordt nog belangrijker voor nieuwe eigenaar van Wehkamp",
+          "title": "Breda bespreekt aanpak personeelstekort en gebrek aan stageplaatsen",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZW5ldHdDLUp6RU0tcnJXTkYwaHRNQVc4VkwxR2Y1Y2NONlVKVWpuazd5N0ZnTGxlblRhV0tqWS01MXp0YmtacUJIdXBvWW5RaW1DUjliME5lanA2YnZyZjBGMXlMaG4wN2JSU1lGbEJMYXVyVVFueklncml3NVFGV0R3YXhPVkNYWkJ4ZDNMdVFWREl6QjRmcGpVVHN6ZW0wYWhuU25IRFhaUjFTOGpRZENUVWZVeG9fUDhGN3lkX1dlamVLNkE5TEYxZENpOFE?oc=5",
-          "source": "de Stentor",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdG5KOXNVcExqbXdQYzlzdVpCa3NGeWhoN280VmVpQlQ1dlZnMTVDTE5tZTFJTXEwQ1UwTzVaNTJaMFYtZ2c2RDZYdzJXalVmVnFVbTZ1UVJFQ2tOc3ZWb1FBcFpud1pWQ0VGVVhCU3NNZWpOODNobVdSaFVSYVVvNU1EQTNBaGo0NjlYN1pHZmpHbXJURjdmc3dvZ0ppUzhlc2dkSkZiem1rZVU?oc=5",
+          "source": "BN DeStem",
           "category": "Bedrijfssignalen in de regio",
-          "date": "1 dec 2026",
+          "date": "7 dec 2026",
           "why": [
             "arbeidsmarkt",
             "regio"
@@ -394,27 +433,66 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Eindhoven kapt ruim veertig bomen voor uitbreiding van Philips Stadion",
+          "title": "F-35, Patriot en drones: GKN Fokker Hoogeveen groeit in Defensie",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWhhekd6WjBtRHlaaWUzV0dSR0JJU2VVbFBrWTFyWGkydFlHbDFlUEU4elRwYno4S2Nzckc1ekNqUkZ1TG1pRkdBalF6Yi1BOXVxLUk1Y3lSeVVIVGQtdkN0dHlqV25odUVabDctb3RBUTNIUGw0NlFncVhGSkItX0QxVVJvR0RDaFRBSlFGWTNSVWRnN1JXSHVjWVdTdDhobjJIazJ2cHBzOVhp?oc=5",
-          "source": "Brabants Dagblad",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd1FYcEJCLWdfTkQ5VVRlbVdVal8wMnZlQlBKRDZvY19CMWI3cVZ2UjlqTjVtN0FWN19VbVp4VDV6d0pUdDctTWxxcENueURTM3NPRXZtajhVbTlXcWtkNU1ScmNyUFhLZlhsam4zZi1RcjFGd3d1LWpJNm9HNXpNSmZ5RVA1UmxSRnBNcmJZRVpTaTM4aTJwbjdhZjM0WjgyUmFhT284U1U0YjRkeDd2QV9CUVlac0Z5c25OMW51RTQ3UV9fWWxaRmxsVEszQ0FlTGJucmI3NDdCWE43YXJPSGZRVUpRTDhxSmc0UHBseXJJZXZicjFzai1tbFF1RXlaMFJsbg?oc=5",
+          "source": "DVHN",
           "category": "Bedrijfssignalen in de regio",
-          "date": "4 dec 2026",
+          "date": "11 dec 2026",
+          "why": [
+            "regio",
+            "bedrijfssignaal"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Sluiting Vredestein Enschede leidde tot leveringsproblemen",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2Q2OGE3bHJfOGgzQVpUcENtT1ktOFlRb1lUR295Z29Vd0V1TU9KbFptWElhRmsyRUkwODhGeTlNek5MNWgzdG5CT3dnYUpVWmpPSGNtc3I0RWRIWEN3djFxV2JyRGpiRjJOR1hWQXRlSkRVQnJnUWZQN3VaUDdodE43ZlRPR3pUai1BQjVCcFk2Q1pPNlVndjF0c1QyVmt0X1pMajln?oc=5",
+          "source": "Bandenportaal",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "9 dec 2026",
+          "why": [
+            "regio",
+            "bedrijfssignaal"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Rotterdam bekijkt terugvordering subsidie na faillissement Stichting 1ouderpunt",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGlrM0RMWUtTWi1JUnpTSEU0TkVINW1lbnBqNWpYTHZxajBGRVlYVnptWm5wZnNGdEdiVHlUQjdqNXJKODVUenhSb0FDYVJtWnFWZzhYVWRKck1VWlVuM2FZdng5R0t0VGlHbWRwMzdGaFF2STVMYkxFMWwxeFBqQjRfNndMYVB0VUpRMi1uNFE1U2ZKSU1FRjN2VFQ1QmhhTEl5YXFxUmVuQzhLZlZqRTFIRnN2ZnZpX3VGdk5KYTAyQXEzLUNrZw?oc=5",
+          "source": "Faillissementsdossier",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "9 dec 2026",
+          "why": [
+            "regio",
+            "bedrijfssignaal"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Afspraken over N270 en Oostelijke Randweg Helmond brengen veiligere wegen én nieuwbouw dichterbij",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVFORzhqOTRnb2JPUDdheVczOUNmR2ZleTZldkRJU3lESTdVNHI2OWlHaU5lQ0x1Y3hnQ2N4T2t5WE9fYXg0MHJVemhRU05SaDRhQnUxZFdaYlAyMkcwN0NyZ0cta0xucUVJSUNYQ1B4Tmh0MzBEVlFSLWc1YlBLb2hnNU1LVDA?oc=5",
+          "source": "Brabant",
+          "category": "Bedrijfssignalen in de regio",
+          "date": "9 dec 2026",
           "why": [
             "regio",
             "bedrijfssignaal"
           ],
           "alsoAt": [
-            "AD.nl"
+            "Nieuwskoerier.nl"
           ]
         },
         {
-          "title": "Hoogste punt uitbreiding Hospice Zwolle",
+          "title": "Gertjan van der Molen nieuwe directeur van Amphion in Doetinchem",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWNvX0g5Y094Nl9kdFU5WVVNSUI2cl95Y2ZZMmxxTHp5eDNwclZfbmdoZmY1V3BLYVoxQVE0MWc0ZGVKNnpzT2dRTU04ODQtcFpsWDRXTmNDdG9VbmZ5Qk1qbHFPRXFaMFZwOEFoaThxWTRQU2dPdmFSWm9SanJlQWZBZXhRakxsZ3pFZEdoVzdZMzR2cDZwVy1jQXI?oc=5",
-          "source": "De Stadskoerier",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODAzWHNyN0ZwbTlOX2dWb0lrbVVYcURXbzNlNlA5b0E4V2wtOV8tRExRVGhhNTY0QmJyZlJobFZkaGhIaTIzNVRuUlQwaExVQ19QcUxUcU1DY1Z1ZzQ3NkZaa2tJQi1DeW42QnhXdkJ5czJyZDY4N0dIb19FcGhvbVp0NnVWamcyVk16UFYxLTBKdEx0bWxFWHVUMWRXOFkwbGVhTjU2YXpQSUlGeGhB?oc=5",
+          "source": "Tubantia",
           "category": "Bedrijfssignalen in de regio",
-          "date": "4 dec 2026",
+          "date": "8 dec 2026",
           "why": [
             "regio",
             "bedrijfssignaal"
@@ -422,12 +500,12 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Het Rijk investeert miljoenen in natuurherstel Brabantse Wal",
+          "title": "Felle kritiek op uitbreiding betaald parkeren Utrecht: dit gaat er veranderen in 2027",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR19TYW03RGk5ekMtZDlKZVMwNEtFaE5YMWh3ZDhVY2FBdTRtbTY4ZEZPTmZ0U0V0d2czSGoxN3gwUGNVZE5vOS1KZEVsYW1KSWJQYUVJSWhNTnV6NlRKN1dya1dPYUpYOWhRa1VCU2E3RUgteDVvY1JUZGJXUEJyQThHdS0zbUVlVUdYbnRNdVVxUkVaUkRtMHdOU2tYSHE0RXZvNUcyVnRudw?oc=5",
-          "source": "BN DeStem",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdXFkNlZIUm43aWxuUjVqQWRKQmJvcUJlWXpxUHZxa0ZHMUxWWV9DbC1oVDFZdkpuTDdlRU1lRjNOTkE2NXFYcEtjejlLdFhQbnU1UDRWdEZybUdOUHo2MDhuLTZpZFlJbWFlTjlsdE95LXppTFY2TkZhVGlNVXVTWUxRY1pST0RYT0FBMmtWZXU3c25vX2JqeVRMYjBsOGdoVGRpTHAxRjR2VTFoenNucDBaV1JKY1BmREpidzVPbER2bENuRzFxc1dRcG5qRG1CNHI2UXdJTQ?oc=5",
+          "source": "Drimble",
           "category": "Bedrijfssignalen in de regio",
-          "date": "3 dec 2026",
+          "date": "7 dec 2026",
           "why": [
             "regio",
             "bedrijfssignaal"
@@ -435,108 +513,15 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Elf Brabantse bedrijven failliet, waaronder bekroond bedrijf dat drankkartons een tweede leven gaf",
+          "title": "Verbetering – Einde aan rituitval in Achterhoek Riverenland niet in zicht – wel uitbreiding in ...",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTTJfbjluX09jTmlJNTNjMzVHc1RVSDBGX1hfR1dtQjZaSzhQcGtLRkNsTTJiZFFvUW5sS3YwazBwb056bDJuUG4teDZORnZQeEo1Qk4zQ2VfbjQxSEswb2FHZkZab1VTTDNRYXRJTkJMTzdJVXFtVHQyTE9UcExoNWVVT1NucG5DczZYZ3Z4cG4wX1cxSjBRYWoxXzFycHdqMGo0WXp6czJNOUlOSVBfdHZuOXcyZHBvMTNnRy1WWExkbnJ5WHFZck9oNE1MQ3VLUXJTb2U1RQ?oc=5",
-          "source": "BN DeStem",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlNQYmI2VFhGcV9EZDVBdm9iRjREN0lkVDRsZlFkcHFrbm05LThvV0g0VEVhNkpfaXItTGJRWnowbWhSajlxTElyclhEVktHRm4xaDJ1SzFjM091THJkTEV6ZkpUaVNzN0RXbm4wTllpT2w1eG1Ib0pqRDVNd2RyMGZqUlNDdm9JcFd3RjV3Vi1NeU9DZm90YkFXM1BpODMxOE91M2xDakFVdndRVTQzbGNJSXVhVUtFQkdMX9IBwgFBVV95cUxNeUh1ZWpNd0xpR1pSckhvT3NBMmo4WVdZYm5UQkJiS1QwOHZPNV9EekVPaFNwSEJDQUpyTlNQYkU2OGhuNE1kNjJpSDl0TldSTlZ1R1ZuTVE4MTVIU0oxNXBJOWlPNlJ3M3huOGdFMUszR0lJQXlOSmF1RmxXNy1YWkRIUkpqaUFqRms2N2NzWDg1eWJwOW9vd01XTHk0dFdhcWJvWVpHMUltOWZ1V1lOcERmMThDbEpoZDB2Z2YyQ0FhUQ?oc=5",
+          "source": "Treinreiziger",
           "category": "Bedrijfssignalen in de regio",
-          "date": "2 dec 2026",
+          "date": "7 dec 2026",
           "why": [
             "regio",
             "bedrijfssignaal"
-          ],
-          "alsoAt": [
-            "De Gelderlander"
-          ]
-        },
-        {
-          "title": "Analyse: sluiting vliegveld Rotterdam kan maatschappij helpen",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DTGhQWjVUb0lJSlptUkpnQkNUbkY4dnBDakJtOTB2OUItd3hfalhKWDBCYjdYQTl6NXdaX3RVeVc3LWhVZDlJdE0yLWNRRlUwWG41UTFMMXNJbDdwb29FN1BVUmo?oc=5",
-          "source": "Architectenweb",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "2 dec 2026",
-          "why": [
-            "regio",
-            "bedrijfssignaal"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Sluiting Splendorfabriek van de baan: kort geding afgelast",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSUJscF9oeWZlNVI3T1M5NFpmWk16Z210N0NlREczQlNYdDU1NDI2NXJURmVMejJHNjkxTkN0V0ZZYjgyUDdNWkk4bDBZdGh0Q1FaQTVLTHgxZThGXzJYNWZGYm5jaUVNY2NHQ2lyeDBIaXRsOGk3dXdOX2RmSzZtT052SVE0bkx2VHl5SWlOYm82Wnh0N3c?oc=5",
-          "source": "Omroep Gelderland",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "30 nov 2026",
-          "why": [
-            "regio",
-            "bedrijfssignaal"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Deze maand failliet in Drenthe: van blokhutbouwer tot voetbaldatabedrijf",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHpUZU90T1B5dGk5cFlhdzNZbVVJTFBKWlN3MFNRY1ZtNXhYbnpqeW5VYkh6ZERDN3QzQV9GV1V6bl9KTGRmYkcxVmw5ZUo4TDFiMnZEaGRBNEgwTE9MdmlGYldVMUxEMnQ4cWhlWlJ1UVVaNUhEYXZ1ek5OamhMeUVhWUpjR05iTXdGSFE1RE0wekk2NC0wTV94N2U1SlQwNEVKOUIwOWRqZTVWMkwzYTFkMA?oc=5",
-          "source": "RTV Drenthe",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "30 nov 2026",
-          "why": [
-            "regio",
-            "bedrijfssignaal"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Nederland investeert 26,5 miljoen euro in defensie-start-ups: focus op quantum, sensoren en space",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjZkNTN0Wjl0SV9OTENsaTA1UnVDeWZER05rQ1QwNFdPOWo5QXFYWXNVYU9mNFVXS1JDeUt2cVFPeHdqYThZMjlGc3RBNEdTLVV0VUhmMnNKaTJoaC1PZFpUY2E1dFc4RmtqVGtDOXIyWG1rZS1JVUNRaFhnV3l6dFFhOWlKVFVmQTQtN3lFYXpNX0dmSlR4bG80MWw0c3o5?oc=5",
-          "source": "112 Apeldoorn",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "30 nov 2026",
-          "why": [
-            "regio",
-            "bedrijfssignaal"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Waarom Eindhoven investeert in groene 'critici' en wat dit oplevert",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjlWWHdhdzBFRmxLcHV0cWRjNEIzOHJsc2xXSEl4ZFNMdlk4M0NlbWREYW51ZkhDTkJxMVdJTU96bnFMOUo1Q29kWkwyaGxTX2JRWk1YdGxreGRleUgzRjBkMGdRYU5adzJzN0hwZk8ybFZhNGxONlN0LWpkMlpaQ1piampVNHhOSGZHSUFkSnpLNDJybktkbm1JWmFEc3F1OHfSAacBQVVfeXFMT1llTUFCWWdDTEVNOGNYd2ZzMlI3Q2hXRlNjR25obG1laGFuOWNCSURGMnFFc3IzbDNfWlZPTEJXVkNwaTNjX3k0WUhHeVNKb3JHYUJLSm4wNmdRSjROOFZqT2QtVEVWbC11WHIweHUzci14OElCRnA4N2xIWFJPeVZ3ZExmLXh3ZkRjSmtIZFd6YTZqZk5zZFRQa0lMTmkteGt6MTBpT28?oc=5",
-          "source": "Stadszaken.nl",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "30 nov 2026",
-          "why": [
-            "regio",
-            "bedrijfssignaal"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Chipstartup uit Silicon Valley vindt nieuwe partners in Brainport",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3hMcGk3bWM4cG5PRlg4Z0gyUGNiNFJxcEd1dWgxM1A1dlJFWEVWQzlydEFhNUJGVUZnU2EyYk9vUUtLZm9nbThGRm5zRVBPUjg4WHI0bkNZWmxrVEpEMzlEUURuS05XLWtnTGYzTkwzRGQyZ0NHaE4zTm5SelhNR3JPRnhlaXVkWGNoZEJEazRlTENfZFZ3?oc=5",
-          "source": "IO+",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "4 dec 2026",
-          "why": [
-            "regio",
-            "industrie"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "1.610 bezoekers ervaren techniek tijdens de Dag van de Techniek Dongen!",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUFZ4Y3BzcjNtM1p5UWZwUEU5bGlUYXhSenFFMXlfM01uVWh0eEVSMnJSQ0l0cmxGaHN0WXNEZVFWN0pHWS1Sd2ROX2JaNVBLeFZQdVI0bXZrd2pnVDNERFpfSnpqOGxJejFYcVRFTGZvdlBCTURFcmtnOV92MTUyVVpJN2dLS0tfRjhhLW5BbWViNjVJOFYtdkkwZXhNcEE?oc=5",
-          "source": "Tilburg.com",
-          "category": "Bedrijfssignalen in de regio",
-          "date": "30 nov 2026",
-          "why": [
-            "regio",
-            "industrie"
           ],
           "alsoAt": []
         }
@@ -547,125 +532,132 @@ const newsData = {
       "priority": true,
       "articles": [
         {
-          "title": "Financiële kater voor Grolsch: dalende omzet en verlies, mede door kostbare reorganisatie",
+          "title": "Praat mee over het functiehuis, de cao en actuele ontwikkelingen bij Prysmian Delft!",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUlvYWdGQkFUWDkyLVdCUE1iVlpjcndRVVpjckgxNmh1WExPd0lGX3pQakFpajhNc0Z5MmJ2eG9jLVZOdkt4UTFwSDhKNTIwR1psZFFRT0VSb0dwbkZxYXh6M3JybDJhNFBLUUNvdzJrWWswN3ZIdE5CSkJFZFh3MmJqWGtUb1RuY0RMZHFaY0NCcHdqVGxrelo5Vzl5NzlBLUVGNFZjV3BXMmpFQUVQMll2QW1SOU12TDJjTjJRS3k5aUJWR1A3djB3?oc=5",
-          "source": "Tubantia",
-          "category": "Arbeidsmarkt en cao",
-          "date": "6 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": [
-            "de Stentor"
-          ]
-        },
-        {
-          "title": "Werkloosheid op Bonaire hoger onder mannen dan onder vrouwen",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWVk3M3EtUlJ2N282V2xIbmtBa1RQckk4bG5rbFlaY1V6WUNQaGxFcEd6c1lYcERZYU9aNG93Yk5zQW5TUUVuVktFdzUzbEczSW1lc0lnOHJqQ3JxR0NDNVdtcGY2ZUd1dDU4SGNVdW9DMXhnODE4Y1VUb1RNMC1aalNZZF9hSERhRW9tLXFmMWpqSHFMeXNPRDBMaXcxTHVMdm1rSXRya08?oc=5",
-          "source": "bonaire.nu",
-          "category": "Arbeidsmarkt en cao",
-          "date": "5 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Tweede onderhandelingsronde cao Bouw & Infra: dag van uitersten en tegenstellingen",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFVUbDF2X3dWTmlYNlk0RUJnLVhHbTRRa1BVTmI3VWIwZTM0clI0M3BTQ3lMb2hZSW4tQ3gyVGVBOF9kOFZQdy1tY3hCV0tpcXdkcDZ1MlBXak5sTUJyZnRzTmJXR3JiSlNqb2UxRUM5S2RJa3RBSFBha1ZYR2lqQ0NXekh2WURFZnNMZkNnQWFCMjlnSUhUMWVDZGlJSlhQR3BROGhNLWdTOGdGUU91MG1tQWhsM2kxeURWVFFOSGdSVlVRNFN5Tm04R3BkU2dySFpRWmxFbzhxRVU2QjRGVEdIaDAxMDIwaTVJ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNGNOaWJscnpoTlFDZjROV0RnQlZ2N2w4dmVfUWthZTRNSEpkbjhCU3d3Si1vQ2xoaXVsdkdLZDdlUDJoNlJBMS13XzN0OC1BZkhwcnprN2JsdmFhbUthNjczZ2xTak41UkJ2di1rVG8wSXpmYWtvSzlselBvWWxtaHhySktRVUNBd1o5RlFtaWZFMGFFYkdCZk5CTlQ4WVM1X1VhX1VPblREM3Nhd0VpQkNKOVVXaVNROS03ZHg4UjFJSGtXYkJhRW9iTF9VcWhOUk1rQUdObmEzbnd3SVYtMVRBMGlZUkc0MkRXZQ?oc=5",
           "source": "CNV Vakmensen",
           "category": "Arbeidsmarkt en cao",
-          "date": "4 dec 2026",
+          "date": "9 dec 2026",
           "why": [
-            "arbeidsmarkt"
+            "arbeidsmarkt",
+            "regio"
           ],
           "alsoAt": []
         },
         {
-          "title": "Systemair Production BV | Akkoord over sociaal plan Systemair Production",
+          "title": "Overeenstemming over nieuwe cao Metalektro",
           "description": "",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeFJpSlY5RzFqcXZxeEkwaDdIck8zRlJGN0hhdTVxZjFaNTZwWHlyT1RBMS1sR1Z3dkZFcDZKUXB0NUpab2pYZzFvT2lLbGh5Ny1qTGgzT0hvZEdpeHBxUWJVdWxfazEyWUJnSEtGQ1pteGdFdVRzUXoxTlAyODIzQjVkbms3aUphNVJGUWxqNVdVRk40NjMtLVFfdGxGU0xtWFgtdzZQMUNnTmxJUlNha19lYUZyRU84MTIwNDdQMzZiQnRFWjdXTEJVcFhKamU2b2ZnSURpQjF2TVhL?oc=5",
-          "source": "CNV Vakmensen",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaGFGNDZzXy1COWQ5OGo0Wkh6SG5wY2xsakJYNVFXZWg3NE8yaGo3SUZzLW5UWGRNTUhvUmEyTV9MUzRpamFXVnZHTXpDYkhEMGRWRkhESDVKMk41d293TDNOSkVpbGxZMm9JV0ZEX19INEFkamFmQVNwdENEZEZBSEdNa0U4MWpKbHBiWVgxNzhZc1hvSWhlclJXSUd3cG9PbEE?oc=5",
+          "source": "Metaal Magazine",
           "category": "Arbeidsmarkt en cao",
-          "date": "2 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Firda helpt werkgevers hun vakmensen mee te laten groeien met hun vak",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGN1SmNTMl83YnlqVzV5anAtWDQwUEI1aTB4R2xzSVNyUENrYkxmaDQxOHdEdDNnOC1YdkRPT1NRNDlHZTN2QVRQVUYxZlZmVG5zYk80cEtXakpoNEtSMEQ5aHYyT0FnTDRMckJmZ2N3aEtfRWZ5d09NaVgtZGlWM0k3TUM3TTZFaTlHak1mSGg5ZHdxSnNla2I2WnpRcDlpc21LbWdtYlFmcXlud2c?oc=5",
-          "source": "www.firda.nl",
-          "category": "Arbeidsmarkt en cao",
-          "date": "2 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Vlaamse gemeenten trekken aan de bel over huisvesting van 'Nederlandse' arbeidsmigranten",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFE0ak14R0RfNmtEZ3ZUVUpSejBmaDJvNFF1NmZxYWZTdGhoYTI5OEFGNUpBcFRSTHdTLXJ3bWk2QTBVRWtFSkNtblhKTkpwRHVaOElCTW51dkp3MFd4WHFpZDhGVHRrVzlLZmppcjFNM1VVTG0yVjdJVTdaMnhPNDFnc21pSnlOWjVZdWJLYjJlX0p2Y2oxUU5LOEZXT3IwTGxudVZEdG5VZHJZeXlwX3JhdXJxYjFqanc2RUlmZUQ4Y3hvamc?oc=5",
-          "source": "Bloemen- en plantennieuws",
-          "category": "Arbeidsmarkt en cao",
-          "date": "1 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Vergunningen voor huisvesting van maximaal 257 arbeidsmigranten in Bleiswijk",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2w1ZlV3OVFEX1E5N2twQ2tZbVA3QnZTRjFFcHY2U01GOUxidlRVWW8wbVc5aFN4T2w1TkhxNE5ieTV4MG9mdmNEYWRwUGJhcFlubV82X3pkRDVrVjVtSWVJQXVtbl8tX3pVQTlJMWltTndFdktWRUVKX0c1ODhKU0dqajB5aDdUWlpqNS1udmZEaTI0TlhLR1R3Z20tVXVIOVlmTnlxdTZndGQ3bWl6U3FkekFmSXZG?oc=5",
-          "source": "Bloemen- en plantennieuws",
-          "category": "Arbeidsmarkt en cao",
-          "date": "1 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Verzekeraar ASR investeert flink in AI, krimp personeelsbestand",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHN2YlotX2VQRjVRZU9nYzVSWDZ0N3A3Mlh6cmxIU2ZjcVdkNnZtSDNqaDdFdXVqOVUxSGJRUW1qbmlnQ1F3aVdlQ0lhcjIydEI1eS1icExxd3JtQkIzd3llbUR0RXhVajNFU1R1ZG9vRi1WZy0tQm0wb3BKMkh2TTVlcmY3X1UwUUtnbWVTTGVyc3IyUVhPSXpCSUF2NzNfZy1ORGFVZk5VVVVwUXpQQTJ5MFAtclp1cUE?oc=5",
-          "source": "Drimble",
-          "category": "Arbeidsmarkt en cao",
-          "date": "1 dec 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "BouwBeurs 2027 brengt bouwinnovaties en vakmensen samen",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTM4TUsyTVg4cnVCT3lxaDVEdnVyZi1JTmU2UktETWhEU0FmLWRBb0ZrMXFnNzdUVDdTWFJlZlVmMmVZU012dDA2dGc3c0JqOWV3MWZaQzNhdndpVjlmcWRUcDIydFRWX2VHY21CVkF1aTBCWnlRLUhNQ2ZGcEIzQUUzSXpSbU5aSkdkc01jcXJqcE0?oc=5",
-          "source": "Glas in Beeld",
-          "category": "Arbeidsmarkt en cao",
-          "date": "30 nov 2026",
-          "why": [
-            "arbeidsmarkt"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Nederlandse defensie-industrie kan omzet verdubbelen, maar opschaling vraagt meer dan geld",
-          "description": "De Nederlandse defensie-industrie kan haar omzet zien groeien van 5,8 miljard euro in 2025 naar 12 miljard euro in 2035. Dat blijkt uit een analyse van ING Research. Hogere defensiebudgetten bieden grote kansen voor de Nederlandse maakindustrie, maar het beperkte aantal oem’s, personeelsschaarste, o",
-          "url": "https://linkmagazine.nl/nederlandse-defensie-industrie-kan-omzet-verdubbelen-maar-opschaling-vraagt-meer-dan-geld/?utm_source=rss&utm_medium=rss&utm_campaign=nederlandse-defensie-industrie-kan-omzet-verdubbelen-maar-opschaling-vraagt-meer-dan-geld",
-          "source": "Link Magazine",
-          "category": "Arbeidsmarkt en cao",
-          "date": "4 dec 2026",
+          "date": "9 dec 2026",
           "why": [
             "arbeidsmarkt",
             "industrie"
+          ],
+          "alsoAt": [
+            "Vraag & Aanbod",
+            "Vraag en Aanbod"
+          ]
+        },
+        {
+          "title": "Nieuwe cao Metalektro: tussen de 3,5% en 4,5% meer loon in 2027",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVM0dlYxNEo1N3dIZlJuX3ZmS0VjOFVHWHM0eF9fVVk2Y2k5bTdhUWdVZ2lYb0pmeTh5N0lTQk4zbXZESVhILVdHQTQtSURUcW8xalpzakgtY2x5THBWTV8xRzZrckJILThfdUZYcmMwRDlfdEtxRHotR09UQ2toLUFlQXVKR0JuQ1pQU0RCTTc?oc=5",
+          "source": "MetaalNieuws",
+          "category": "Arbeidsmarkt en cao",
+          "date": "9 dec 2026",
+          "why": [
+            "arbeidsmarkt",
+            "industrie"
+          ],
+          "alsoAt": [
+            "FNV",
+            "Metaalnieuws"
+          ]
+        },
+        {
+          "title": "Fabriek die incontinentiebroekjes maakt breidt uit: extra personeel gezocht",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0x5Q2VhZHBPTXNwMlhPNE8xejdQZVFqMEFtZVg3N3Ric2lQNEN0RE9RRUc3MGF5TE9QWDcyM0t0eWxRSjFPZUlDMnhDZUtOZElKT2daVUQ4ZzJMa1JtOTZQYW1LdzVEaFkwUE43S0xCRVdsZm9NRktRVFVKdDhWeTFuLXU0YUtnaS1zMVlFa0RQU2J5LTFtM2c5WUdwbW9ZajRlX3NKdmM4aGJiUXhYTm9VclJfcGt2UlJwRDZuYi1mcHhOUlE?oc=5",
+          "source": "De Gelderlander",
+          "category": "Arbeidsmarkt en cao",
+          "date": "9 dec 2026",
+          "why": [
+            "arbeidsmarkt",
+            "industrie"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "CBS: recordaantal vrouwen aan het werk, verschil werkloosheid met mannen nihil",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN0prTXZSMjZWaER3UTVrUVFYcnFtcUhmM0NoRkNpdnRHSjFDbDJURHNXa3hPZ1B1SXpBVGJ1VWZfbTVPVjVGSEJnbVdPMHZMalZHdkNTS2o4S1RPMzZFekFSMmFrMFpiTUlzbUwzemRoWmZ1QkswTGNucXVwYnB4Sm1ERVBhZW1MMTg0WjBjeVVNVldlTFk4TXd0YnNPem83UU9SVTRSWmJla3BfazQ3QVRIOGs1WHpoWnZzQUttTkhqY1d5Q2hJaE9ES05sUTI2eWc?oc=5",
+          "source": "bnr.nl",
+          "category": "Arbeidsmarkt en cao",
+          "date": "11 dec 2026",
+          "why": [
+            "arbeidsmarkt"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Vrouwen halen achterstand op arbeidsmarkt bijna in, behalve bij lonen",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlVlanVWNHd2em5CS3lmNmJ6Sm91X0tNcnJublNBZkNzaEtmM0VCaW5YRXMtNkFiMnpPTVlUc1JOeFNxWkxSalZNamlhM1VmUXFpWEh5NzFFbmNRcUZtZUN1OGxkWlFIdG5lM3RBR2NwZEdrUkdnNGVDZGpuVnd6NkhZMEZJdTFLS1lPZGVNM2tTZw?oc=5",
+          "source": "RTL.nl",
+          "category": "Arbeidsmarkt en cao",
+          "date": "11 dec 2026",
+          "why": [
+            "arbeidsmarkt"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Kloof tussen mannen en vrouwen op arbeidsmarkt in veertig jaar flink gekrompen",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObnoyM1B3V1hVdEROeWZSazliZ0xFQkdyZjcydzFxdXRPeTNIeERoODc3a2RJcXpfVmtnc010MWJDcDM5V2ZFUFV4YzQ1dlpOWTZVZHBVemhsc29WeVYwZkdxOWVJWTZTLXBrM0NTSS1IQTZLakVaR1pDM2NaNGp5eWhfMU53RUlzR1R5VUZqdzBVRVc3dlNDR1lUSUFjVVQ0V1pibTRXcHUzRXh5RVRRWTBiSklXOHJzS3c?oc=5",
+          "source": "NU",
+          "category": "Arbeidsmarkt en cao",
+          "date": "11 dec 2026",
+          "why": [
+            "arbeidsmarkt"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Nog lang geen goede cao Bouw en Infra in zicht",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOThBVi1pRGlGLWh0VThQSHAzVU1od0JnNXluUEJHVFJrdjg4RTJFMWFxa2VPZHkydWk0UUtvY25vYktuc1BvR2JHRWNsc2huSGpGWXkxNFV6bVduemw4dUI5NTFTekJpeDl3eTQwc0pTb2kxNGN5NzNJN1NZV0d0UFJGaXNFTC1NcTFWYzFYZUV4N2cyS1lkRW9hcU9PUklpUHFwTkRRODdQRDJIMWJNWk43ZlVMcW8?oc=5",
+          "source": "FNV",
+          "category": "Arbeidsmarkt en cao",
+          "date": "10 dec 2026",
+          "why": [
+            "arbeidsmarkt"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Biggelaar richt nieuw infrabedrijf op en zoekt vakmensen",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRW9YYUc3cWVDTVV4ZTVGSEVmbnBfV1FldjNNU1R1em8ydi1lUzVSQ1ByaFM3cUd2RWRuUDFjZkZCclVnaVVFWDdNcTFqcUFnQTMySFVCTjRobWVXR19rMFNuaHNNTXRlZ3pHQmV0R1E4R0pYb1BDNGxNcGxBYldqTU9Rb3dxa2g0d2tFRnFyVWMyUjg1clNtcVY2NTJ3NHpkeGFfNWtBcw?oc=5",
+          "source": "Infrasite",
+          "category": "Arbeidsmarkt en cao",
+          "date": "10 dec 2026",
+          "why": [
+            "arbeidsmarkt"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "1.150 Rabobank-medewerkers eisen herstel van vertrouwen en gesprek over cao",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYlo5cWxrQkZxZ25SODcwdERVWDRFVmdZbVNlWHBkNGxhTnlzTVg2TVF0Q3JUZi1kOVhRa2FVTEtieGFlQTlzNHY3dlVoLVJXd3JIM3BOLWdPLW5DZzVqSnplZXFrMXJsbjJ1dTFtLXVjUXhuRmR5dDdQQ1VIdWdIUTdKRldCU056SHQ5YkZQdXctSkpTRldBTEx1SDBXVTcxZEdfdU1BNA?oc=5",
+          "source": "VVP online -",
+          "category": "Arbeidsmarkt en cao",
+          "date": "10 dec 2026",
+          "why": [
+            "arbeidsmarkt"
           ],
           "alsoAt": []
         }
@@ -676,51 +668,12 @@ const newsData = {
       "priority": false,
       "articles": [
         {
-          "title": "Linthorst neemt Schouten Hazerswoude over",
-          "description": "Technisch dienstverlener Linthorst neemt installatiebedrijf Schouten Hazerswoude over. Bij dit bedrijf werken 13 medewerkers. Met de overname breidt Linthorst haar...",
-          "url": "https://www.installatie.nl/nieuws/linthorst-neemt-schouten-hazerswoude-over/",
-          "source": "Installatie.nl",
-          "category": "Branche: industrie, installatie, bouw",
-          "date": "30 nov 2026",
-          "why": [
-            "arbeidsmarkt",
-            "bedrijfssignaal",
-            "industrie"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "Het industriële cluster Hoang Lau versnelt de investeringen in de maakindustrie in 2027.",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVJCTU5LWWRVTmJCUms1VUFEN1hDajEyQ1VKZ25xSmtRNlpUSlQxVlIxaWRyMVFRUlNQano3NV95d1Z1OXN5VGRFMjdNR1c5LUJyRnpDOU1MRlo2OFRTeUE3YWRTZlN1S0FUSlJOU0tJU0ZQc3NrMHdoeDc4endzN2lCY0J2TEdLTzlMQmwwMC1VMTdiT2c?oc=5",
-          "source": "Vietnam.vn",
-          "category": "Branche: industrie, installatie, bouw",
-          "date": "5 dec 2026",
-          "why": [
-            "bedrijfssignaal",
-            "industrie"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "PMI november: Nieuwe orders in de ASEAN-regio stijgen sterk, de Vietnamese maakindustrie zet de groei voort.",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDN5WWxaOEtaaTk3bHlOek0yU2Mta1gxaENmRWlhQnFWSzBsWVpBaktway1HeldHay1OTEpIR0Nacmx6X0h3eGY1V212TVV4X2VEQl9KZWlnbmxiWUlXcllaR3F1eS1kYXVUcW5Wd24wOEJTMy04THVGcWFaOWQwM3hFN1JTTldnSU5vY1ZUZTBMaUNHQWRrXzZrN0l5WDB5N0Q1UHJ3cGlpY3JqNlJ6X2psVQ?oc=5",
-          "source": "Vietnam.vn",
-          "category": "Branche: industrie, installatie, bouw",
-          "date": "6 dec 2026",
-          "why": [
-            "industrie"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "LionVolt haalt €31 miljoen op voor opschaling Europese batterijproductie",
-          "description": "De Eindhovense batterijontwikkelaar LionVolt heeft in een Series A-investeringsronde 31 miljoen euro opgehaald. Met het kapitaal wil de TNO-spin-off de marktintroductie van zijn innovatieve 3D-batterijtechnologie versnellen en de Europese productiecapaciteit uitbreiden. Daarmee wil het bedrijf bijdr",
-          "url": "https://linkmagazine.nl/lionvolt-haalt-e31-miljoen-op-voor-opschaling-europese-batterijproductie/?utm_source=rss&utm_medium=rss&utm_campaign=lionvolt-haalt-e31-miljoen-op-voor-opschaling-europese-batterijproductie",
+          "title": "HENSOLDT investeert in Sky Spy om defensie-innovaties sneller op te schalen",
+          "description": "Het Duitse defensie- en technologieconcern HENSOLDT heeft als strategisch investeerder deelgenomen aan een financieringsronde van Sky Spy, een American-Estonian ontwikkelaar van dual-usetechnologie voor signaaldetectie en elektronische inlichtingenvergaring. Met de investering versterkt HENSOLDT zij",
+          "url": "https://linkmagazine.nl/hensoldt-investeert-in-sky-spy-om-defensie-innovaties-sneller-op-te-schalen/?utm_source=rss&utm_medium=rss&utm_campaign=hensoldt-investeert-in-sky-spy-om-defensie-innovaties-sneller-op-te-schalen",
           "source": "Link Magazine",
           "category": "Branche: industrie, installatie, bouw",
-          "date": "3 dec 2026",
+          "date": "10 dec 2026",
           "why": [
             "bedrijfssignaal",
             "industrie"
@@ -728,12 +681,12 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "R&D Top 50: ASML met afstand koploper",
-          "description": "ASML heeft zijn voorsprong in de R&D Top 50 van 2026 vergroot. Met 3,35 miljard euro aan Nederlandse R&D-uitgaven investeert...",
-          "url": "https://www.metaalmagazine.nl/productietechniek/rd-top-50-asml-met-afstand-koploper/111939/",
-          "source": "Metaal Magazine",
+          "title": "Vier maakbedrijven in Bergeijk pakken netcongestie aan met gezamenlijke transportovereenkomst",
+          "description": "Bax Metaal, Lemmens Metaalbewerking, Kempen Cladding en WILVO hebben samen met netbeheerder Enexis een groepstransportovereenkomst (GTO) ondertekend. Het is de tweede overeenkomst op bedrijventerrein De Waterlaat in Bergeijk, waar eerder dit jaar al de eerste energiehub van Brabant tot stand kwam. D",
+          "url": "https://linkmagazine.nl/vier-maakbedrijven-in-bergeijk-pakken-netcongestie-aan-met-gezamenlijke-transportovereenkomst/?utm_source=rss&utm_medium=rss&utm_campaign=vier-maakbedrijven-in-bergeijk-pakken-netcongestie-aan-met-gezamenlijke-transportovereenkomst",
+          "source": "Link Magazine",
           "category": "Branche: industrie, installatie, bouw",
-          "date": "3 dec 2026",
+          "date": "10 dec 2026",
           "why": [
             "bedrijfssignaal",
             "industrie"
@@ -741,12 +694,25 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Meer ruimte op stroomnet mogelijk, ondernemers nemen onvoldoende maatregelen",
-          "description": "Het Nederlandse elektriciteitsnet lijkt in verschillende regio’s minder zwaar belast dan netbeheerders veronderstellen. Tegelijkertijd zijn steeds minder ondernemers van plan zelf maatregelen te nemen tegen netcongestie. Dat blijkt uit twee afzonderlijke onderzoeken van adviesbureau SiRM en de Rijks",
-          "url": "https://www.vraagenaanbod.nl/meer-ruimte-op-stroomnet-mogelijk-ondernemers-nemen-onvoldoende-maatregelen/",
+          "title": "Aalbers Installatietechniek sluit aan bij VDK Groep",
+          "description": "Een dag na de bekendmaking van de overname van United Installaties uit Hasselt maakt VDK Groep bekend dat ook Aalbers...",
+          "url": "https://www.installatie.nl/ondernemen/acquisitie/aalbers-installatietechniek-sluit-aan-bij-vdk-groep/",
+          "source": "Installatie.nl",
+          "category": "Branche: industrie, installatie, bouw",
+          "date": "10 dec 2026",
+          "why": [
+            "bedrijfssignaal",
+            "industrie"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Hurco ziet vraag naar complexere CNC-machines toenemen",
+          "description": "Verspanende bedrijven investeren steeds vaker in vijfassige bewerkingscentra, multifunctionele draaimachines en geautomatiseerde productiesystemen. Dat constateert machineleverancier Hurco Europe, die dankzij een aantrekkende vraag in de laatste maanden van 2026 met een beter gevuld orderboek aan 20",
+          "url": "https://www.vraagenaanbod.nl/europese-machineleverancier-ziet-vraag-naar-complexere-cnc-machines-toenemen/",
           "source": "Vraag en Aanbod",
           "category": "Branche: industrie, installatie, bouw",
-          "date": "3 dec 2026",
+          "date": "10 dec 2026",
           "why": [
             "bedrijfssignaal",
             "industrie"
@@ -754,24 +720,12 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Industriereuzen stellen kabinet voor keuze: ingrijpen of fabrieken zien verdwijnen",
-          "description": "",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSlVOMktHRXA2T09YeDRkMTIzQndOTDdYTWh4MTZEOHRyQnZrSElpSDdYZ09YLW5yWXRWTElnM2RDUUJOY1ZpMjZvZkJYV1d3c09EcU0xS19xQjcyVFdoVGFkQUt2R1pUdjF2cjIyMzMtaENNZUxuX3JsTVdnVVczX0p5c2Jab3RsbmJieHBmblNXdXFNSVdHcWFESDI3WWs5YTB3aHhSbUtXblhxU20yNmo1RFkya2RiY1RvNnpkdVc0RkxsTmIyag?oc=5",
-          "source": "De Gelderlander",
+          "title": "Met overname CastFast brengt ExOne gietindustrie onder één virtueel dak",
+          "description": "Gaat de overname van CastFast door ExOne de gietindustrie in beweging zetten? Feit is dat de fabrikant van zandprinters voor de gietindustrie voortaan de complete keten beheert: van ontwerp van gietmallen tot en met de afgewerkte gietstukken. CastFast is een online platform waarop gebruikers hun ond",
+          "url": "https://made-in-europe.nu/2026/12/met-overname-castfast-brengt-exone-gietindustrie-onder-een-virtueel-dak/",
+          "source": "Made-in-Europe",
           "category": "Branche: industrie, installatie, bouw",
-          "date": "3 dec 2026",
-          "why": [
-            "industrie"
-          ],
-          "alsoAt": []
-        },
-        {
-          "title": "CNC LiftArm start lokale productie in Verenigde Staten",
-          "description": "De Nederlandse fabrikant CNC LiftArm breidt zijn productieactiviteiten uit naar de Verenigde Staten. Het bedrijf heeft in Sully, in de Amerikaanse staat Iowa, een vestiging opgericht waar til- en positioneersystemen voor de metaalbewerkende industrie worden geproduceerd. Met de uitbreiding wil de fa",
-          "url": "https://www.vraagenaanbod.nl/cnc-liftarm-start-lokale-productie-in-verenigde-staten/",
-          "source": "Vraag en Aanbod",
-          "category": "Branche: industrie, installatie, bouw",
-          "date": "3 dec 2026",
+          "date": "10 dec 2026",
           "why": [
             "bedrijfssignaal",
             "industrie"
@@ -779,12 +733,12 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "Nevi PMI: groei Nederlandse industrie zet productiecapaciteit onder druk",
-          "description": "De Nederlandse industrie groeit in het hoogste tempo in vierenhalf jaar. De Nevi PMI steeg in november met 1 punt naar 56,0. Tegelijkertijd lopen de levertijden van materialen op en komen bij steeds meer bedrijven de grenzen van de productiecapaciteit in zicht. Volgens ABN AMRO neemt daarmee de nood",
-          "url": "https://www.vraagenaanbod.nl/nevi-pmi-groei-nederlandse-industrie-zet-productiecapaciteit-onder-druk/",
-          "source": "Vraag en Aanbod",
+          "title": "Stikstofvrijstelling moet netcongestie verminderen en maakindustrie ruimte geven voor groei",
+          "description": "Het kabinet wil de uitbreiding van het Nederlandse stroomnet versnellen door een stikstofvrijstelling in te voeren voor de aanleg en verzwaring van energie-infrastructuur. De EU-lidstaten hebben ingestemd met het Nederlandse voorstel, dat onderdeel is van het Europese Grids Package. De nieuwe regelg",
+          "url": "https://linkmagazine.nl/stikstofvrijstelling-moet-netcongestie-verminderen-en-maakindustrie-ruimte-geven-voor-groei/?utm_source=rss&utm_medium=rss&utm_campaign=stikstofvrijstelling-moet-netcongestie-verminderen-en-maakindustrie-ruimte-geven-voor-groei",
+          "source": "Link Magazine",
           "category": "Branche: industrie, installatie, bouw",
-          "date": "3 dec 2026",
+          "date": "10 dec 2026",
           "why": [
             "bedrijfssignaal",
             "industrie"
@@ -792,19 +746,42 @@ const newsData = {
           "alsoAt": []
         },
         {
-          "title": "CNC LiftArm gaat lokaal produceren in de VS",
-          "description": "De eerste leveringen vanuit de Amerikaanse vestiging aan klanten vinden plaats in januari. De Nederlandse vestiging blijft Europa en de rest van de wereld bedienen. Belangrijke mijlpaal “De uitbreiding naar de Verenigde Staten is voor ons een belangrijke mijlpaal”, zegt Bart van Halteren, oprichter ",
-          "url": "https://www.metaalnieuws.nl/cnc-liftarm-gaat-lokaal-produceren-in-de-vs/",
+          "title": "Bright World of Metals 2027 richt zich nadrukkelijker op transformatie metaalindustrie",
+          "description": "Concurrerend en duurzaam De metaalindustrie staat voor grote uitdagingen. Energie is een steeds belangrijkere strategische factor, het terugdringen van CO₂-uitstoot beïnvloedt investeringsbeslissingen en nieuwe technologieën veranderen productieprocessen in hoog tempo. Tegelijkertijd verschuiven mar",
+          "url": "https://www.metaalnieuws.nl/bright-world-of-metals-2027-richt-zich-nadrukkelijker-op-transformatie-metaalindustrie/",
           "source": "Metaalnieuws",
           "category": "Branche: industrie, installatie, bouw",
-          "date": "2 dec 2026",
+          "date": "9 dec 2026",
           "why": [
             "bedrijfssignaal",
             "industrie"
           ],
-          "alsoAt": [
-            "Made-in-Europe"
-          ]
+          "alsoAt": []
+        },
+        {
+          "title": "Machine-export groeit ruim twee keer zo hard als totale goederenexport",
+          "description": "Nederland voerde in de eerste helft van 2026 dertien procent meer machines en apparaten uit dan in dezelfde periode een jaar eerder. Daarmee groeide deze productgroep in volume het sterkst. Het totale Nederlandse goederenexportvolume nam met 4,9 procent toe, blijkt uit voorlopige cijfers van het Cen",
+          "url": "https://www.vraagenaanbod.nl/machine-export-groeit-ruim-twee-keer-zo-hard-als-totale-goederenexport/",
+          "source": "Vraag en Aanbod",
+          "category": "Branche: industrie, installatie, bouw",
+          "date": "8 dec 2026",
+          "why": [
+            "bedrijfssignaal",
+            "industrie"
+          ],
+          "alsoAt": []
+        },
+        {
+          "title": "Vynova Geleen: medewerkers sloegen alarm over veiligheid bij herstart fabriek",
+          "description": "",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZU9hWGJMM081THBQUl9BclhPYThmdTd0TWlzeV82Vi1zczlDV0FXemtzeDNGQlJGRGdOUjhybUQycnpNWkNXNnVVY3o5elF3Qjh3ZTV6Zm5OV09BcWhaZnpjSWNWSFY3eVdPQk1PM2RBZmxXaS1FWGhRRWdqSnUwZGtYWHJPUGdZUnJ4bzhFcllpZEFveWk2UFZLZGFOOE1DMnQ4UUNWOWlSaHlQN0tnaDJtWm9CVXJfZnZLeVhhSGVNem80?oc=5",
+          "source": "Faillissementsdossier",
+          "category": "Branche: industrie, installatie, bouw",
+          "date": "7 dec 2026",
+          "why": [
+            "industrie"
+          ],
+          "alsoAt": []
         }
       ]
     },
@@ -813,36 +790,32 @@ const newsData = {
       "priority": false,
       "articles": [
         {
-          "title": "Jan Govaerts (theMatchBox): ‘Bureaus die hun data niet op orde hebben, zijn over twee jaar niet meer relevant’",
-          "description": "Staffingbedrijven investeren volop in AI, automatisering en nieuwe recruitmentsoftware. Maar volgens Jan Govaerts van theMatchBox kijken veel organisaties nog te veel naar de technologie en te weinig naar de kwaliteit van hun eigen data. Juist daar ligt volgens hem de sleutel tot meer plaatsingen, m",
-          "url": "https://www.recruitmenttech.nl/2026/12/01/jan-govaerts-thematchbox-bureaus-die-hun-data-niet-op-orde-hebben-zijn-over-twee-jaar-niet-meer-relevant/",
+          "title": "Onderzoek: transparantie bij AI-video-interviews beïnvloedt aantrekkelijkheid werkgever",
+          "description": "AI-video-interviews worden steeds vaker ingezet om kandidaten vroeg in het selectieproces te beoordelen. Nieuw onderzoek laat zien dat niet alleen de technologie zelf telt, maar vooral hoe eerlijk en transparant kandidaten het proces ervaren. Die perceptie hangt sterk samen met hoe aantrekkelijk zij",
+          "url": "https://www.recruitmenttech.nl/2026/12/11/onderzoek-transparantie-bij-ai-video-interviews-beinvloedt-aantrekkelijkheid-werkgever/",
           "source": "Recruitmenttech",
           "category": "Vakkennis recruitment (voor Wouter zelf)",
-          "date": "1 dec 2026",
-          "why": [
-            "industrie"
-          ],
+          "date": "11 dec 2026",
+          "why": [],
           "alsoAt": []
         },
         {
-          "title": "7 staffing tech-trends die in 2027 het verschil maken",
-          "description": "De staffingmarkt verandert razendsnel. AI, slimme automatisering en nieuwe recruitmenttechnologie bieden uitzendbureaus, recruitmentbureaus en detacheerders steeds meer mogelijkheden om efficiënter te werken, kandidaten beter te bedienen en meer plaatsingen te realiseren. Tijdens het online Recruitm",
-          "url": "https://www.recruitmenttech.nl/2026/11/30/7-staffing-tech-trends-die-in-2027-het-verschil-maken/",
+          "title": "House of HR haalt AI-recruitmenttechnologie van HiringAgents in huis",
+          "description": "House of HR gaat de AI agents van HiringAgents inzetten voor recruitmenttaken zoals de screening van kandidaten en het plannen van gesprekken.",
+          "url": "https://www.recruitmenttech.nl/2026/12/10/house-of-hr-haalt-ai-recruitmenttechnologie-van-hiringagents-in-huis/",
           "source": "Recruitmenttech",
           "category": "Vakkennis recruitment (voor Wouter zelf)",
-          "date": "30 nov 2026",
-          "why": [
-            "industrie"
-          ],
+          "date": "10 dec 2026",
+          "why": [],
           "alsoAt": []
         },
         {
-          "title": "Breaking: Talentech neemt Jobylon over en wil groeien in de Benelux",
-          "description": "Talentech neemt Jobylon over om te groeien in de Benelux. Wat betekent de overname voor klanten, recruitmentsoftware en AI?",
-          "url": "https://www.recruitmenttech.nl/2026/12/04/breaking-talentech-neemt-jobylon-over-en-wil-groeien-in-de-benelux/",
+          "title": "Waarom zou je nog recruitmentsoftware kopen als je die ook zelf kunt bouwen? (1/5)",
+          "description": "Zelf recruitmentsoftware bouwen met AI of inkopen? Europese praktijkcases laten zien waarom ook een hybride strategie interessant is.",
+          "url": "https://www.recruitmenttech.nl/2026/12/10/recruitmentsoftware-bouwen-kopen-combineren-strategie/",
           "source": "Recruitmenttech",
           "category": "Vakkennis recruitment (voor Wouter zelf)",
-          "date": "4 dec 2026",
+          "date": "10 dec 2026",
           "why": [],
           "alsoAt": []
         }
